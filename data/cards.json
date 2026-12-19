@@ -1,0 +1,994 @@
+{
+  "Abeyance": {
+    "manaCost": "{1}{W}",
+    "type": "Instant",
+    "oracleText": "Until end of turn, target player can't cast instant or sorcery spells, and that player can't activate abilities that aren't mana abilities.\nDraw a card.",
+    "setCode": "wth",
+    "image": "assets/cards/abeyance.jpg",
+    "scryfall": "https://scryfall.com/card/wth/1/abeyance"
+  },
+  "Accumulated Knowledge": {
+    "manaCost": "{1}{U}",
+    "type": "Instant",
+    "oracleText": "Draw a card, then draw cards equal to the number of cards named Accumulated Knowledge in all graveyards.",
+    "setCode": "nem",
+    "image": "assets/cards/accumulated-knowledge.jpg",
+    "scryfall": "https://scryfall.com/card/nem/26/accumulated-knowledge"
+  },
+  "Annul": {
+    "manaCost": "{U}",
+    "type": "Instant",
+    "oracleText": "Counter target artifact or enchantment spell.",
+    "setCode": "usg",
+    "image": "assets/cards/annul.jpg",
+    "scryfall": "https://scryfall.com/card/usg/59/annul"
+  },
+  "Armageddon": {
+    "manaCost": "{3}{W}",
+    "type": "Sorcery",
+    "oracleText": "Destroy all lands.",
+    "setCode": "4ed",
+    "image": "assets/cards/armageddon.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/5/armageddon"
+  },
+  "Arrogant Wurm": {
+    "manaCost": "{3}{G}{G}",
+    "type": "Creature — Wurm",
+    "oracleText": "Trample\nMadness {2}{G} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)",
+    "power": "4",
+    "toughness": "4",
+    "setCode": "tor",
+    "image": "assets/cards/arrogant-wurm.jpg",
+    "scryfall": "https://scryfall.com/card/tor/120/arrogant-wurm"
+  },
+  "Attunement": {
+    "manaCost": "{2}{U}",
+    "type": "Enchantment",
+    "oracleText": "Return this enchantment to its owner's hand: Draw three cards, then discard four cards.",
+    "setCode": "usg",
+    "image": "assets/cards/attunement.jpg",
+    "scryfall": "https://scryfall.com/card/usg/61/attunement"
+  },
+  "Aura of Silence": {
+    "manaCost": "{1}{W}{W}",
+    "type": "Enchantment",
+    "oracleText": "Artifact and enchantment spells your opponents cast cost {2} more to cast.\nSacrifice this enchantment: Destroy target artifact or enchantment.",
+    "setCode": "wth",
+    "image": "assets/cards/aura-of-silence.jpg",
+    "scryfall": "https://scryfall.com/card/wth/7/aura-of-silence"
+  },
+  "Back to Basics": {
+    "manaCost": "{2}{U}",
+    "type": "Enchantment",
+    "oracleText": "Nonbasic lands don't untap during their controllers' untap steps.",
+    "setCode": "usg",
+    "image": "assets/cards/back-to-basics.jpg",
+    "scryfall": "https://scryfall.com/card/usg/62/back-to-basics"
+  },
+  "Black Vise": {
+    "manaCost": "{1}",
+    "type": "Artifact",
+    "oracleText": "As this artifact enters, choose an opponent.\nAt the beginning of the chosen player's upkeep, this artifact deals X damage to that player, where X is the number of cards in their hand minus 4.",
+    "setCode": "4ed",
+    "image": "assets/cards/black-vise.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/299/black-vise"
+  },
+  "Blue Elemental Blast": {
+    "manaCost": "{U}",
+    "type": "Instant",
+    "oracleText": "Choose one —\n• Counter target red spell.\n• Destroy target red permanent.",
+    "setCode": "4ed",
+    "image": "assets/cards/blue-elemental-blast.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/63/blue-elemental-blast"
+  },
+  "Bottomless Pit": {
+    "manaCost": "{1}{B}{B}",
+    "type": "Enchantment",
+    "oracleText": "At the beginning of each player's upkeep, that player discards a card at random.",
+    "setCode": "sth",
+    "image": "assets/cards/bottomless-pit.jpg",
+    "scryfall": "https://scryfall.com/card/sth/51/bottomless-pit"
+  },
+  "Brain Freeze": {
+    "manaCost": "{1}{U}",
+    "type": "Instant",
+    "oracleText": "Target player mills three cards.\nStorm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.)",
+    "setCode": "scg",
+    "image": "assets/cards/brain-freeze.jpg",
+    "scryfall": "https://scryfall.com/card/scg/29/brain-freeze"
+  },
+  "Cabal Therapy": {
+    "manaCost": "{B}",
+    "type": "Sorcery",
+    "oracleText": "Choose a nonland card name. Target player reveals their hand and discards all cards with that name.\nFlashback—Sacrifice a creature. (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "setCode": "jud",
+    "image": "assets/cards/cabal-therapy.jpg",
+    "scryfall": "https://scryfall.com/card/jud/62/cabal-therapy"
+  },
+  "Call of the Herd": {
+    "manaCost": "{2}{G}",
+    "type": "Sorcery",
+    "oracleText": "Create a 3/3 green Elephant creature token.\nFlashback {3}{G} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "setCode": "ody",
+    "image": "assets/cards/call-of-the-herd.jpg",
+    "scryfall": "https://scryfall.com/card/ody/231/call-of-the-herd"
+  },
+  "Chain of Vapor": {
+    "manaCost": "{U}",
+    "type": "Instant",
+    "oracleText": "Return target nonland permanent to its owner's hand. Then that permanent's controller may sacrifice a land of their choice. If the player does, they may copy this spell and may choose a new target for that copy.",
+    "setCode": "ons",
+    "image": "assets/cards/chain-of-vapor.jpg",
+    "scryfall": "https://scryfall.com/card/ons/73/chain-of-vapor"
+  },
+  "Choke": {
+    "manaCost": "{2}{G}",
+    "type": "Enchantment",
+    "oracleText": "Islands don't untap during their controllers' untap steps.",
+    "setCode": "tmp",
+    "image": "assets/cards/choke.jpg",
+    "scryfall": "https://scryfall.com/card/tmp/219/choke"
+  },
+  "Circular Logic": {
+    "manaCost": "{2}{U}",
+    "type": "Instant",
+    "oracleText": "Counter target spell unless its controller pays {1} for each card in your graveyard.\nMadness {U} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)",
+    "setCode": "tor",
+    "image": "assets/cards/circular-logic.jpg",
+    "scryfall": "https://scryfall.com/card/tor/33/circular-logic"
+  },
+  "Control Magic": {
+    "manaCost": "{2}{U}{U}",
+    "type": "Enchantment — Aura",
+    "oracleText": "Enchant creature\nYou control enchanted creature.",
+    "setCode": "4ed",
+    "image": "assets/cards/control-magic.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/64/control-magic"
+  },
+  "Counterspell": {
+    "manaCost": "{U}{U}",
+    "type": "Instant",
+    "oracleText": "Counter target spell.",
+    "setCode": "ice",
+    "image": "assets/cards/counterspell.jpg",
+    "scryfall": "https://scryfall.com/card/ice/64/counterspell"
+  },
+  "Crumble": {
+    "manaCost": "{G}",
+    "type": "Instant",
+    "oracleText": "Destroy target artifact. It can't be regenerated. That artifact's controller gains life equal to its mana value.",
+    "setCode": "4ed",
+    "image": "assets/cards/crumble.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/239/crumble"
+  },
+  "Dark Ritual": {
+    "manaCost": "{B}",
+    "type": "Instant",
+    "oracleText": "Add {B}{B}{B}.",
+    "setCode": "ice",
+    "image": "assets/cards/dark-ritual.jpg",
+    "scryfall": "https://scryfall.com/card/ice/120/dark-ritual"
+  },
+  "Dark Supplicant": {
+    "manaCost": "{B}",
+    "type": "Creature — Human Cleric",
+    "oracleText": "{T}, Sacrifice three Clerics: Search your graveyard, hand, and/or library for a card named Scion of Darkness and put it onto the battlefield. If you search your library this way, shuffle.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "lgn",
+    "image": "assets/cards/dark-supplicant.jpg",
+    "scryfall": "https://scryfall.com/card/lgn/64/dark-supplicant"
+  },
+  "Daze": {
+    "manaCost": "{1}{U}",
+    "type": "Instant",
+    "oracleText": "You may return an Island you control to its owner's hand rather than pay this spell's mana cost.\nCounter target spell unless its controller pays {1}.",
+    "setCode": "nem",
+    "image": "assets/cards/daze.jpg",
+    "scryfall": "https://scryfall.com/card/nem/30/daze"
+  },
+  "Decree of Justice": {
+    "manaCost": "{X}{X}{2}{W}{W}",
+    "type": "Sorcery",
+    "oracleText": "Create X 4/4 white Angel creature tokens with flying.\nCycling {2}{W} ({2}{W}, Discard this card: Draw a card.)\nWhen you cycle this card, you may pay {X}. If you do, create X 1/1 white Soldier creature tokens.",
+    "setCode": "scg",
+    "image": "assets/cards/decree-of-justice.jpg",
+    "scryfall": "https://scryfall.com/card/scg/8/decree-of-justice"
+  },
+  "Defense Grid": {
+    "manaCost": "{2}",
+    "type": "Artifact",
+    "oracleText": "Each spell costs {3} more to cast except during its controller's turn.",
+    "setCode": "ulg",
+    "image": "assets/cards/defense-grid.jpg",
+    "scryfall": "https://scryfall.com/card/ulg/125/defense-grid"
+  },
+  "Diabolic Edict": {
+    "manaCost": "{1}{B}",
+    "type": "Instant",
+    "oracleText": "Target player sacrifices a creature of their choice.",
+    "setCode": "tmp",
+    "image": "assets/cards/diabolic-edict.jpg",
+    "scryfall": "https://scryfall.com/card/tmp/128/diabolic-edict"
+  },
+  "Disenchant": {
+    "manaCost": "{1}{W}",
+    "type": "Instant",
+    "oracleText": "Destroy target artifact or enchantment.",
+    "setCode": "ice",
+    "image": "assets/cards/disenchant.jpg",
+    "scryfall": "https://scryfall.com/card/ice/20/disenchant"
+  },
+  "Dominate": {
+    "manaCost": "{X}{1}{U}{U}",
+    "type": "Instant",
+    "oracleText": "Gain control of target creature with mana value X or less.",
+    "setCode": "nem",
+    "image": "assets/cards/dominate.jpg",
+    "scryfall": "https://scryfall.com/card/nem/31/dominate"
+  },
+  "Duress": {
+    "manaCost": "{B}",
+    "type": "Sorcery",
+    "oracleText": "Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card.",
+    "setCode": "usg",
+    "image": "assets/cards/duress.jpg",
+    "scryfall": "https://scryfall.com/card/usg/132/duress"
+  },
+  "Enchantress's Presence": {
+    "manaCost": "{2}{G}",
+    "type": "Enchantment",
+    "oracleText": "Whenever you cast an enchantment spell, draw a card.",
+    "setCode": "ons",
+    "image": "assets/cards/enchantresss-presence.jpg",
+    "scryfall": "https://scryfall.com/card/ons/261/enchantresss-presence"
+  },
+  "Essence Flare": {
+    "manaCost": "{U}",
+    "type": "Enchantment — Aura",
+    "oracleText": "Enchant creature\nEnchanted creature gets +2/+0.\nAt the beginning of the upkeep of enchanted creature's controller, put a -0/-1 counter on that creature.",
+    "setCode": "ice",
+    "image": "assets/cards/essence-flare.jpg",
+    "scryfall": "https://scryfall.com/card/ice/69/essence-flare"
+  },
+  "Eternal Dragon": {
+    "manaCost": "{5}{W}{W}",
+    "type": "Creature — Dragon Spirit",
+    "oracleText": "Flying\n{3}{W}{W}: Return this card from your graveyard to your hand. Activate only during your upkeep.\nPlainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)",
+    "power": "5",
+    "toughness": "5",
+    "setCode": "scg",
+    "image": "assets/cards/eternal-dragon.jpg",
+    "scryfall": "https://scryfall.com/card/scg/12/eternal-dragon"
+  },
+  "Exalted Angel": {
+    "manaCost": "{4}{W}{W}",
+    "type": "Creature — Angel",
+    "oracleText": "Flying\nWhenever this creature deals damage, you gain that much life.\nMorph {2}{W}{W} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)",
+    "power": "4",
+    "toughness": "5",
+    "setCode": "ons",
+    "image": "assets/cards/exalted-angel.jpg",
+    "scryfall": "https://scryfall.com/card/ons/28/exalted-angel"
+  },
+  "Fireblast": {
+    "manaCost": "{4}{R}{R}",
+    "type": "Instant",
+    "oracleText": "You may sacrifice two Mountains rather than pay this spell's mana cost.\nFireblast deals 4 damage to any target.",
+    "setCode": "vis",
+    "image": "assets/cards/fireblast.jpg",
+    "scryfall": "https://scryfall.com/card/vis/79/fireblast"
+  },
+  "Flash of Insight": {
+    "manaCost": "{X}{1}{U}",
+    "type": "Instant",
+    "oracleText": "Look at the top X cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.\nFlashback—{1}{U}, Exile X blue cards from your graveyard. (You may cast this card from your graveyard for its flashback cost, then exile it. You can't exile Flash of Insight to pay for its own flashback cost.)",
+    "setCode": "jud",
+    "image": "assets/cards/flash-of-insight.jpg",
+    "scryfall": "https://scryfall.com/card/jud/40/flash-of-insight"
+  },
+  "Fling": {
+    "manaCost": "{1}{R}",
+    "type": "Instant",
+    "oracleText": "As an additional cost to cast this spell, sacrifice a creature.\nFling deals damage equal to the sacrificed creature's power to any target.",
+    "setCode": "sth",
+    "image": "assets/cards/fling.jpg",
+    "scryfall": "https://scryfall.com/card/sth/82/fling"
+  },
+  "Foil": {
+    "manaCost": "{2}{U}{U}",
+    "type": "Instant",
+    "oracleText": "You may discard an Island card and another card rather than pay this spell's mana cost.\nCounter target spell.",
+    "setCode": "pcy",
+    "image": "assets/cards/foil.jpg",
+    "scryfall": "https://scryfall.com/card/pcy/34/foil"
+  },
+  "Forsaken City": {
+    "manaCost": "",
+    "type": "Land",
+    "oracleText": "This land doesn't untap during your untap step.\nAt the beginning of your upkeep, you may exile a card from your hand. If you do, untap this land.\n{T}: Add one mana of any color.",
+    "setCode": "pls",
+    "image": "assets/cards/forsaken-city.jpg",
+    "scryfall": "https://scryfall.com/card/pls/139/forsaken-city"
+  },
+  "Gaea's Blessing": {
+    "manaCost": "{1}{G}",
+    "type": "Sorcery",
+    "oracleText": "Target player shuffles up to three target cards from their graveyard into their library.\nDraw a card.\nWhen this card is put into your graveyard from your library, shuffle your graveyard into your library.",
+    "setCode": "wth",
+    "image": "assets/cards/gaeas-blessing.jpg",
+    "scryfall": "https://scryfall.com/card/wth/129/gaeas-blessing"
+  },
+  "Gerrard's Verdict": {
+    "manaCost": "{W}{B}",
+    "type": "Sorcery",
+    "oracleText": "Target player discards two cards. You gain 3 life for each land card discarded this way.",
+    "setCode": "apc",
+    "image": "assets/cards/gerrards-verdict.jpg",
+    "scryfall": "https://scryfall.com/card/apc/102/gerrards-verdict"
+  },
+  "Glowrider": {
+    "manaCost": "{2}{W}",
+    "type": "Creature — Human Cleric",
+    "oracleText": "Noncreature spells cost {1} more to cast.",
+    "power": "2",
+    "toughness": "1",
+    "setCode": "lgn",
+    "image": "assets/cards/glowrider.jpg",
+    "scryfall": "https://scryfall.com/card/lgn/15/glowrider"
+  },
+  "Goblin Lackey": {
+    "manaCost": "{R}",
+    "type": "Creature — Goblin",
+    "oracleText": "Whenever this creature deals damage to a player, you may put a Goblin permanent card from your hand onto the battlefield.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "usg",
+    "image": "assets/cards/goblin-lackey.jpg",
+    "scryfall": "https://scryfall.com/card/usg/190/goblin-lackey"
+  },
+  "Goblin Tinkerer": {
+    "manaCost": "{1}{R}",
+    "type": "Creature — Goblin Artificer",
+    "oracleText": "{R}, {T}: Destroy target artifact. That artifact deals damage equal to its mana value to this creature.",
+    "power": "1",
+    "toughness": "2",
+    "setCode": "mir",
+    "image": "assets/cards/goblin-tinkerer.jpg",
+    "scryfall": "https://scryfall.com/card/mir/180/goblin-tinkerer"
+  },
+  "Goblin Warchief": {
+    "manaCost": "{1}{R}{R}",
+    "type": "Creature — Goblin Warrior",
+    "oracleText": "Goblin spells you cast cost {1} less to cast.\nGoblins you control have haste.",
+    "power": "2",
+    "toughness": "2",
+    "setCode": "scg",
+    "image": "assets/cards/goblin-warchief.jpg",
+    "scryfall": "https://scryfall.com/card/scg/97/goblin-warchief"
+  },
+  "Grim Lavamancer": {
+    "manaCost": "{R}",
+    "type": "Creature — Human Wizard",
+    "oracleText": "{R}, {T}, Exile two cards from your graveyard: This creature deals 2 damage to any target.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "tor",
+    "image": "assets/cards/grim-lavamancer.jpg",
+    "scryfall": "https://scryfall.com/card/tor/100/grim-lavamancer"
+  },
+  "Gush": {
+    "manaCost": "{4}{U}",
+    "type": "Instant",
+    "oracleText": "You may return two Islands you control to their owner's hand rather than pay this spell's mana cost.\nDraw two cards.",
+    "setCode": "mmq",
+    "image": "assets/cards/gush.jpg",
+    "scryfall": "https://scryfall.com/card/mmq/82/gush"
+  },
+  "Hermit Druid": {
+    "manaCost": "{1}{G}",
+    "type": "Creature — Human Druid",
+    "oracleText": "{G}, {T}: Reveal cards from the top of your library until you reveal a basic land card. Put that card into your hand and all other cards revealed this way into your graveyard.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "sth",
+    "image": "assets/cards/hermit-druid.jpg",
+    "scryfall": "https://scryfall.com/card/sth/108/hermit-druid"
+  },
+  "Hidden Gibbons": {
+    "manaCost": "{G}",
+    "type": "Enchantment",
+    "oracleText": "When an opponent casts an instant spell, if this permanent is an enchantment, it becomes a 4/4 Ape creature.",
+    "setCode": "ulg",
+    "image": "assets/cards/hidden-gibbons.jpg",
+    "scryfall": "https://scryfall.com/card/ulg/104/hidden-gibbons"
+  },
+  "Hydroblast": {
+    "manaCost": "{U}",
+    "type": "Instant",
+    "oracleText": "Choose one —\n• Counter target spell if it's red.\n• Destroy target permanent if it's red.",
+    "setCode": "ice",
+    "image": "assets/cards/hydroblast.jpg",
+    "scryfall": "https://scryfall.com/card/ice/72/hydroblast"
+  },
+  "Hypnotic Specter": {
+    "manaCost": "{1}{B}{B}",
+    "type": "Creature — Specter",
+    "oracleText": "Flying\nWhenever this creature deals damage to an opponent, that player discards a card at random.",
+    "power": "2",
+    "toughness": "2",
+    "setCode": "4ed",
+    "image": "assets/cards/hypnotic-specter.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/142/hypnotic-specter"
+  },
+  "Impulse": {
+    "manaCost": "{1}{U}",
+    "type": "Instant",
+    "oracleText": "Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.",
+    "setCode": "vis",
+    "image": "assets/cards/impulse.jpg",
+    "scryfall": "https://scryfall.com/card/vis/34/impulse"
+  },
+  "Island": {
+    "manaCost": "",
+    "type": "Basic Land — Island",
+    "oracleText": "({T}: Add {U}.)",
+    "setCode": "ice",
+    "image": "assets/cards/island.jpg",
+    "scryfall": "https://scryfall.com/card/ice/368/island"
+  },
+  "Jackal Pup": {
+    "manaCost": "{R}",
+    "type": "Creature — Jackal",
+    "oracleText": "Whenever this creature is dealt damage, it deals that much damage to you.",
+    "power": "2",
+    "toughness": "1",
+    "setCode": "tmp",
+    "image": "assets/cards/jackal-pup.jpg",
+    "scryfall": "https://scryfall.com/card/tmp/183/jackal-pup"
+  },
+  "Mana Short": {
+    "manaCost": "{2}{U}",
+    "type": "Instant",
+    "oracleText": "Tap all lands target player controls and that player loses all unspent mana.",
+    "setCode": "7ed",
+    "image": "assets/cards/mana-short.jpg",
+    "scryfall": "https://scryfall.com/card/7ed/86%E2%98%85/mana-short"
+  },
+  "Meddling Mage": {
+    "manaCost": "{W}{U}",
+    "type": "Creature — Human Wizard",
+    "oracleText": "As this creature enters, choose a nonland card name.\nSpells with the chosen name can't be cast.",
+    "power": "2",
+    "toughness": "2",
+    "setCode": "pls",
+    "image": "assets/cards/meddling-mage.jpg",
+    "scryfall": "https://scryfall.com/card/pls/116/meddling-mage"
+  },
+  "Mishra's Factory": {
+    "manaCost": "",
+    "type": "Land",
+    "oracleText": "{T}: Add {C}.\n{1}: This land becomes a 2/2 Assembly-Worker artifact creature until end of turn. It's still a land.\n{T}: Target Assembly-Worker creature gets +1/+1 until end of turn.",
+    "setCode": "4ed",
+    "image": "assets/cards/mishras-factory.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/361/mishras-factory"
+  },
+  "Mogg Salvage": {
+    "manaCost": "{2}{R}",
+    "type": "Instant",
+    "oracleText": "If an opponent controls an Island and you control a Mountain, you may cast this spell without paying its mana cost.\nDestroy target artifact.",
+    "setCode": "nem",
+    "image": "assets/cards/mogg-salvage.jpg",
+    "scryfall": "https://scryfall.com/card/nem/94/mogg-salvage"
+  },
+  "Mox Diamond": {
+    "manaCost": "{0}",
+    "type": "Artifact",
+    "oracleText": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+    "setCode": "sth",
+    "image": "assets/cards/mox-diamond.jpg",
+    "scryfall": "https://scryfall.com/card/sth/138/mox-diamond"
+  },
+  "Nantuko Vigilante": {
+    "manaCost": "{3}{G}",
+    "type": "Creature — Insect Druid Mutant",
+    "oracleText": "Morph {1}{G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)\nWhen this creature is turned face up, destroy target artifact or enchantment.",
+    "power": "3",
+    "toughness": "2",
+    "setCode": "lgn",
+    "image": "assets/cards/nantuko-vigilante.jpg",
+    "scryfall": "https://scryfall.com/card/lgn/132/nantuko-vigilante"
+  },
+  "Naturalize": {
+    "manaCost": "{1}{G}",
+    "type": "Instant",
+    "oracleText": "Destroy target artifact or enchantment.",
+    "setCode": "ons",
+    "image": "assets/cards/naturalize.jpg",
+    "scryfall": "https://scryfall.com/card/ons/275/naturalize"
+  },
+  "Oath of Druids": {
+    "manaCost": "{1}{G}",
+    "type": "Enchantment",
+    "oracleText": "At the beginning of each player's upkeep, that player chooses target player who controls more creatures than they do and is their opponent. The first player may reveal cards from the top of their library until they reveal a creature card. If the first player does, that player puts that card onto the battlefield and all other cards revealed this way into their graveyard.",
+    "setCode": "exo",
+    "image": "assets/cards/oath-of-druids.jpg",
+    "scryfall": "https://scryfall.com/card/exo/115/oath-of-druids"
+  },
+  "Opalescence": {
+    "manaCost": "{2}{W}{W}",
+    "type": "Enchantment",
+    "oracleText": "Each other non-Aura enchantment is a creature in addition to its other types and has base power and base toughness each equal to its mana value.",
+    "setCode": "uds",
+    "image": "assets/cards/opalescence.jpg",
+    "scryfall": "https://scryfall.com/card/uds/13/opalescence"
+  },
+  "Opt": {
+    "manaCost": "{U}",
+    "type": "Instant",
+    "oracleText": "Scry 1. (Look at the top card of your library. You may put that card on the bottom.)\nDraw a card.",
+    "setCode": "inv",
+    "image": "assets/cards/opt.jpg",
+    "scryfall": "https://scryfall.com/card/inv/64/opt"
+  },
+  "Orim's Chant": {
+    "manaCost": "{W}",
+    "type": "Instant",
+    "oracleText": "Kicker {W} (You may pay an additional {W} as you cast this spell.)\nTarget player can't cast spells this turn. If this spell was kicked, creatures can't attack this turn.",
+    "setCode": "pls",
+    "image": "assets/cards/orims-chant.jpg",
+    "scryfall": "https://scryfall.com/card/pls/11/orims-chant"
+  },
+  "Overload": {
+    "manaCost": "{R}",
+    "type": "Instant",
+    "oracleText": "Kicker {2} (You may pay an additional {2} as you cast this spell.)\nDestroy target artifact if its mana value is 2 or less. If this spell was kicked, destroy that artifact if its mana value is 5 or less instead.",
+    "setCode": "inv",
+    "image": "assets/cards/overload.jpg",
+    "scryfall": "https://scryfall.com/card/inv/157/overload"
+  },
+  "Parallax Wave": {
+    "manaCost": "{2}{W}{W}",
+    "type": "Enchantment",
+    "oracleText": "Fading 5 (This enchantment enters with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can't, sacrifice it.)\nRemove a fade counter from this enchantment: Exile target creature.\nWhen this enchantment leaves the battlefield, each player returns to the battlefield all cards they own exiled with it.",
+    "setCode": "nem",
+    "image": "assets/cards/parallax-wave.jpg",
+    "scryfall": "https://scryfall.com/card/nem/17/parallax-wave"
+  },
+  "Peek": {
+    "manaCost": "{U}",
+    "type": "Instant",
+    "oracleText": "Look at target player's hand.\nDraw a card.",
+    "setCode": "ody",
+    "image": "assets/cards/peek.jpg",
+    "scryfall": "https://scryfall.com/card/ody/91/peek"
+  },
+  "Pernicious Deed": {
+    "manaCost": "{1}{B}{G}",
+    "type": "Enchantment",
+    "oracleText": "{X}, Sacrifice this enchantment: Destroy each artifact, creature, and enchantment with mana value X or less.",
+    "setCode": "apc",
+    "image": "assets/cards/pernicious-deed.jpg",
+    "scryfall": "https://scryfall.com/card/apc/114/pernicious-deed"
+  },
+  "Phyrexian Devourer": {
+    "manaCost": "{6}",
+    "type": "Artifact Creature — Phyrexian Construct",
+    "oracleText": "When this creature's power is 7 or greater, sacrifice it.\nExile the top card of your library: Put X +1/+1 counters on this creature, where X is the exiled card's mana value.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "all",
+    "image": "assets/cards/phyrexian-devourer.jpg",
+    "scryfall": "https://scryfall.com/card/all/125/phyrexian-devourer"
+  },
+  "Phyrexian Dreadnought": {
+    "manaCost": "{1}",
+    "type": "Artifact Creature — Phyrexian Dreadnought",
+    "oracleText": "Trample\nWhen this creature enters, sacrifice it unless you sacrifice any number of creatures with total power 12 or greater.",
+    "power": "12",
+    "toughness": "12",
+    "setCode": "mir",
+    "image": "assets/cards/phyrexian-dreadnought.jpg",
+    "scryfall": "https://scryfall.com/card/mir/315/phyrexian-dreadnought"
+  },
+  "Plaguebearer": {
+    "manaCost": "{1}{B}",
+    "type": "Creature — Zombie",
+    "oracleText": "{X}{X}{B}: Destroy target nonblack creature with mana value X.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "exo",
+    "image": "assets/cards/plaguebearer.jpg",
+    "scryfall": "https://scryfall.com/card/exo/71/plaguebearer"
+  },
+  "Portent": {
+    "manaCost": "{U}",
+    "type": "Sorcery",
+    "oracleText": "Look at the top three cards of target player's library, then put them back in any order. You may have that player shuffle.\nDraw a card at the beginning of the next turn's upkeep.",
+    "setCode": "ice",
+    "image": "assets/cards/portent.jpg",
+    "scryfall": "https://scryfall.com/card/ice/90/portent"
+  },
+  "Powder Keg": {
+    "manaCost": "{2}",
+    "type": "Artifact",
+    "oracleText": "At the beginning of your upkeep, you may put a fuse counter on this artifact.\n{T}, Sacrifice this artifact: Destroy each artifact and creature with mana value equal to the number of fuse counters on this artifact.",
+    "setCode": "uds",
+    "image": "assets/cards/powder-keg.jpg",
+    "scryfall": "https://scryfall.com/card/uds/136/powder-keg"
+  },
+  "Priest of Titania": {
+    "manaCost": "{1}{G}",
+    "type": "Creature — Elf Druid",
+    "oracleText": "{T}: Add {G} for each Elf on the battlefield.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "usg",
+    "image": "assets/cards/priest-of-titania.jpg",
+    "scryfall": "https://scryfall.com/card/usg/270/priest-of-titania"
+  },
+  "Psychatog": {
+    "manaCost": "{1}{U}{B}",
+    "type": "Creature — Atog",
+    "oracleText": "Discard a card: This creature gets +1/+1 until end of turn.\nExile two cards from your graveyard: This creature gets +1/+1 until end of turn.",
+    "power": "1",
+    "toughness": "2",
+    "setCode": "ody",
+    "image": "assets/cards/psychatog.jpg",
+    "scryfall": "https://scryfall.com/card/ody/292/psychatog"
+  },
+  "Pyroblast": {
+    "manaCost": "{R}",
+    "type": "Instant",
+    "oracleText": "Choose one —\n• Counter target spell if it's blue.\n• Destroy target permanent if it's blue.",
+    "setCode": "ice",
+    "image": "assets/cards/pyroblast.jpg",
+    "scryfall": "https://scryfall.com/card/ice/213/pyroblast"
+  },
+  "Quirion Dryad": {
+    "manaCost": "{1}{G}",
+    "type": "Creature — Dryad",
+    "oracleText": "Whenever you cast a spell that's white, blue, black, or red, put a +1/+1 counter on this creature.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "pls",
+    "image": "assets/cards/quirion-dryad.jpg",
+    "scryfall": "https://scryfall.com/card/pls/89/quirion-dryad"
+  },
+  "Red Elemental Blast": {
+    "manaCost": "{R}",
+    "type": "Instant",
+    "oracleText": "Choose one —\n• Counter target blue spell.\n• Destroy target blue permanent.",
+    "setCode": "4ed",
+    "image": "assets/cards/red-elemental-blast.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/218/red-elemental-blast"
+  },
+  "Replenish": {
+    "manaCost": "{3}{W}",
+    "type": "Sorcery",
+    "oracleText": "Return all enchantment cards from your graveyard to the battlefield. (Auras with nothing to enchant remain in your graveyard.)",
+    "setCode": "uds",
+    "image": "assets/cards/replenish.jpg",
+    "scryfall": "https://scryfall.com/card/uds/15/replenish"
+  },
+  "Reprisal": {
+    "manaCost": "{1}{W}",
+    "type": "Instant",
+    "oracleText": "Destroy target creature with power 4 or greater. It can't be regenerated.",
+    "setCode": "all",
+    "image": "assets/cards/reprisal.jpg",
+    "scryfall": "https://scryfall.com/card/all/13a/reprisal"
+  },
+  "Rishadan Port": {
+    "manaCost": "",
+    "type": "Land",
+    "oracleText": "{T}: Add {C}.\n{1}, {T}: Tap target land.",
+    "setCode": "mmq",
+    "image": "assets/cards/rishadan-port.jpg",
+    "scryfall": "https://scryfall.com/card/mmq/324/rishadan-port"
+  },
+  "Rotlung Reanimator": {
+    "manaCost": "{2}{B}",
+    "type": "Creature — Zombie Cleric",
+    "oracleText": "Whenever this creature or another Cleric dies, create a 2/2 black Zombie creature token.",
+    "power": "2",
+    "toughness": "2",
+    "setCode": "ons",
+    "image": "assets/cards/rotlung-reanimator.jpg",
+    "scryfall": "https://scryfall.com/card/ons/164/rotlung-reanimator"
+  },
+  "Rushing River": {
+    "manaCost": "{2}{U}",
+    "type": "Instant",
+    "oracleText": "Kicker—Sacrifice a land. (You may sacrifice a land in addition to any other costs as you cast this spell.)\nReturn target nonland permanent to its owner's hand. If this spell was kicked, return another target nonland permanent to its owner's hand.",
+    "setCode": "pls",
+    "image": "assets/cards/rushing-river.jpg",
+    "scryfall": "https://scryfall.com/card/pls/30/rushing-river"
+  },
+  "Scion of Darkness": {
+    "manaCost": "{5}{B}{B}{B}",
+    "type": "Creature — Avatar",
+    "oracleText": "Trample\nWhenever this creature deals combat damage to a player, you may put target creature card from that player's graveyard onto the battlefield under your control.\nCycling {3} ({3}, Discard this card: Draw a card.)",
+    "power": "6",
+    "toughness": "6",
+    "setCode": "lgn",
+    "image": "assets/cards/scion-of-darkness.jpg",
+    "scryfall": "https://scryfall.com/card/lgn/79/scion-of-darkness"
+  },
+  "Seal of Cleansing": {
+    "manaCost": "{1}{W}",
+    "type": "Enchantment",
+    "oracleText": "Sacrifice this enchantment: Destroy target artifact or enchantment.",
+    "setCode": "nem",
+    "image": "assets/cards/seal-of-cleansing.jpg",
+    "scryfall": "https://scryfall.com/card/nem/18/seal-of-cleansing"
+  },
+  "Smother": {
+    "manaCost": "{1}{B}",
+    "type": "Instant",
+    "oracleText": "Destroy target creature with mana value 3 or less. It can't be regenerated.",
+    "setCode": "ons",
+    "image": "assets/cards/smother.jpg",
+    "scryfall": "https://scryfall.com/card/ons/170/smother"
+  },
+  "Snuff Out": {
+    "manaCost": "{3}{B}",
+    "type": "Instant",
+    "oracleText": "If you control a Swamp, you may pay 4 life rather than pay this spell's mana cost.\nDestroy target nonblack creature. It can't be regenerated.",
+    "setCode": "mmq",
+    "image": "assets/cards/snuff-out.jpg",
+    "scryfall": "https://scryfall.com/card/mmq/162/snuff-out"
+  },
+  "Solitary Confinement": {
+    "manaCost": "{2}{W}",
+    "type": "Enchantment",
+    "oracleText": "At the beginning of your upkeep, sacrifice this enchantment unless you discard a card.\nSkip your draw step.\nYou have shroud. (You can't be the target of spells or abilities.)\nPrevent all damage that would be dealt to you.",
+    "setCode": "jud",
+    "image": "assets/cards/solitary-confinement.jpg",
+    "scryfall": "https://scryfall.com/card/jud/24/solitary-confinement"
+  },
+  "Sphere of Resistance": {
+    "manaCost": "{2}",
+    "type": "Artifact",
+    "oracleText": "Spells cost {1} more to cast.",
+    "setCode": "exo",
+    "image": "assets/cards/sphere-of-resistance.jpg",
+    "scryfall": "https://scryfall.com/card/exo/139/sphere-of-resistance"
+  },
+  "Squee, Goblin Nabob": {
+    "manaCost": "{2}{R}",
+    "type": "Legendary Creature — Goblin",
+    "oracleText": "At the beginning of your upkeep, you may return this card from your graveyard to your hand.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "mmq",
+    "image": "assets/cards/squee-goblin-nabob.jpg",
+    "scryfall": "https://scryfall.com/card/mmq/214/squee-goblin-nabob"
+  },
+  "Standstill": {
+    "manaCost": "{1}{U}",
+    "type": "Enchantment",
+    "oracleText": "When a player casts a spell, sacrifice this enchantment. If you do, each of that player's opponents draws three cards.",
+    "setCode": "ody",
+    "image": "assets/cards/standstill.jpg",
+    "scryfall": "https://scryfall.com/card/ody/102/standstill"
+  },
+  "Stasis": {
+    "manaCost": "{1}{U}",
+    "type": "Enchantment",
+    "oracleText": "Players skip their untap steps.\nAt the beginning of your upkeep, sacrifice this enchantment unless you pay {U}.",
+    "setCode": "4ed",
+    "image": "assets/cards/stasis.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/104/stasis"
+  },
+  "Stifle": {
+    "manaCost": "{U}",
+    "type": "Instant",
+    "oracleText": "Counter target activated or triggered ability. (Mana abilities can't be targeted.)",
+    "setCode": "scg",
+    "image": "assets/cards/stifle.jpg",
+    "scryfall": "https://scryfall.com/card/scg/52/stifle"
+  },
+  "Stone Rain": {
+    "manaCost": "{2}{R}",
+    "type": "Sorcery",
+    "oracleText": "Destroy target land.",
+    "setCode": "ice",
+    "image": "assets/cards/stone-rain.jpg",
+    "scryfall": "https://scryfall.com/card/ice/217/stone-rain"
+  },
+  "Survival of the Fittest": {
+    "manaCost": "{1}{G}",
+    "type": "Enchantment",
+    "oracleText": "{G}, Discard a creature card: Search your library for a creature card, reveal that card, put it into your hand, then shuffle.",
+    "setCode": "exo",
+    "image": "assets/cards/survival-of-the-fittest.jpg",
+    "scryfall": "https://scryfall.com/card/exo/129/survival-of-the-fittest"
+  },
+  "Swords to Plowshares": {
+    "manaCost": "{W}",
+    "type": "Instant",
+    "oracleText": "Exile target creature. Its controller gains life equal to its power.",
+    "setCode": "ice",
+    "image": "assets/cards/swords-to-plowshares.jpg",
+    "scryfall": "https://scryfall.com/card/ice/54/swords-to-plowshares"
+  },
+  "Sylvan Library": {
+    "manaCost": "{1}{G}",
+    "type": "Enchantment",
+    "oracleText": "At the beginning of your draw step, you may draw two additional cards. If you do, choose two cards in your hand drawn this turn. For each of those cards, pay 4 life or put the card on top of your library.",
+    "setCode": "4ed",
+    "image": "assets/cards/sylvan-library.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/273/sylvan-library"
+  },
+  "Terravore": {
+    "manaCost": "{1}{G}{G}",
+    "type": "Creature — Lhurgoyf",
+    "oracleText": "Trample\nTerravore's power and toughness are each equal to the number of land cards in all graveyards.",
+    "power": "*",
+    "toughness": "*",
+    "setCode": "ody",
+    "image": "assets/cards/terravore.jpg",
+    "scryfall": "https://scryfall.com/card/ody/278/terravore"
+  },
+  "The Rack": {
+    "manaCost": "{1}",
+    "type": "Artifact",
+    "oracleText": "As this artifact enters, choose an opponent.\nAt the beginning of the chosen player's upkeep, this artifact deals X damage to that player, where X is 3 minus the number of cards in their hand.",
+    "setCode": "4ed",
+    "image": "assets/cards/the-rack.jpg",
+    "scryfall": "https://scryfall.com/card/4ed/352/the-rack"
+  },
+  "Threaten": {
+    "manaCost": "{2}{R}",
+    "type": "Sorcery",
+    "oracleText": "Untap target creature and gain control of it until end of turn. That creature gains haste until end of turn. (It can attack and {T} this turn.)",
+    "setCode": "ons",
+    "image": "assets/cards/threaten.jpg",
+    "scryfall": "https://scryfall.com/card/ons/241/threaten"
+  },
+  "Thwart": {
+    "manaCost": "{2}{U}{U}",
+    "type": "Instant",
+    "oracleText": "You may return three Islands you control to their owner's hand rather than pay this spell's mana cost.\nCounter target spell.",
+    "setCode": "mmq",
+    "image": "assets/cards/thwart.jpg",
+    "scryfall": "https://scryfall.com/card/mmq/108/thwart"
+  },
+  "Tinker": {
+    "manaCost": "{2}{U}",
+    "type": "Sorcery",
+    "oracleText": "As an additional cost to cast this spell, sacrifice an artifact.\nSearch your library for an artifact card, put that card onto the battlefield, then shuffle.",
+    "setCode": "ulg",
+    "image": "assets/cards/tinker.jpg",
+    "scryfall": "https://scryfall.com/card/ulg/45/tinker"
+  },
+  "Tsabo's Web": {
+    "manaCost": "{2}",
+    "type": "Artifact",
+    "oracleText": "When this artifact enters, draw a card.\nEach land with an activated ability that isn't a mana ability doesn't untap during its controller's untap step.",
+    "setCode": "inv",
+    "image": "assets/cards/tsabos-web.jpg",
+    "scryfall": "https://scryfall.com/card/inv/317/tsabos-web"
+  },
+  "Uktabi Orangutan": {
+    "manaCost": "{2}{G}",
+    "type": "Creature — Ape",
+    "oracleText": "When this creature enters, destroy target artifact.",
+    "power": "2",
+    "toughness": "2",
+    "setCode": "vis",
+    "image": "assets/cards/uktabi-orangutan.jpg",
+    "scryfall": "https://scryfall.com/card/vis/123/uktabi-orangutan"
+  },
+  "Vendetta": {
+    "manaCost": "{B}",
+    "type": "Instant",
+    "oracleText": "Destroy target nonblack creature. It can't be regenerated. You lose life equal to that creature's toughness.",
+    "setCode": "mmq",
+    "image": "assets/cards/vendetta.jpg",
+    "scryfall": "https://scryfall.com/card/mmq/170/vendetta"
+  },
+  "Vindicate": {
+    "manaCost": "{1}{W}{B}",
+    "type": "Sorcery",
+    "oracleText": "Destroy target permanent.",
+    "setCode": "apc",
+    "image": "assets/cards/vindicate.jpg",
+    "scryfall": "https://scryfall.com/card/apc/126/vindicate"
+  },
+  "Vision Charm": {
+    "manaCost": "{U}",
+    "type": "Instant",
+    "oracleText": "Choose one —\n• Target player mills four cards.\n• Choose a land type and a basic land type. Each land of the first chosen type becomes the second chosen type until end of turn.\n• Target artifact phases out. (While it's phased out, it's treated as though it doesn't exist. It phases in before its controller untaps during their next untap step.)",
+    "setCode": "vis",
+    "image": "assets/cards/vision-charm.jpg",
+    "scryfall": "https://scryfall.com/card/vis/49/vision-charm"
+  },
+  "Volrath's Shapeshifter": {
+    "manaCost": "{1}{U}{U}",
+    "type": "Creature — Phyrexian Shapeshifter",
+    "oracleText": "As long as the top card of your graveyard is a creature card, this creature has the full text of that card and has the text \"{2}: Discard a card.\" (This creature has that card's name, mana cost, color, types, abilities, power, and toughness.)\n{2}: Discard a card.",
+    "power": "0",
+    "toughness": "1",
+    "setCode": "sth",
+    "image": "assets/cards/volraths-shapeshifter.jpg",
+    "scryfall": "https://scryfall.com/card/sth/48/volraths-shapeshifter"
+  },
+  "Wall of Blossoms": {
+    "manaCost": "{1}{G}",
+    "type": "Creature — Plant Wall",
+    "oracleText": "Defender\nWhen this creature enters, draw a card.",
+    "power": "0",
+    "toughness": "4",
+    "setCode": "sth",
+    "image": "assets/cards/wall-of-blossoms.jpg",
+    "scryfall": "https://scryfall.com/card/sth/125/wall-of-blossoms"
+  },
+  "Waterfront Bouncer": {
+    "manaCost": "{1}{U}",
+    "type": "Creature — Merfolk Spellshaper",
+    "oracleText": "{U}, {T}, Discard a card: Return target creature to its owner's hand.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "mmq",
+    "image": "assets/cards/waterfront-bouncer.jpg",
+    "scryfall": "https://scryfall.com/card/mmq/114/waterfront-bouncer"
+  },
+  "Wild Mongrel": {
+    "manaCost": "{1}{G}",
+    "type": "Creature — Dog",
+    "oracleText": "Discard a card: This creature gets +1/+1 and becomes the color of your choice until end of turn.",
+    "power": "2",
+    "toughness": "2",
+    "setCode": "ody",
+    "image": "assets/cards/wild-mongrel.jpg",
+    "scryfall": "https://scryfall.com/card/ody/283/wild-mongrel"
+  },
+  "Wirewood Symbiote": {
+    "manaCost": "{G}",
+    "type": "Creature — Insect",
+    "oracleText": "Return an Elf you control to its owner's hand: Untap target creature. Activate only once each turn.",
+    "power": "1",
+    "toughness": "1",
+    "setCode": "scg",
+    "image": "assets/cards/wirewood-symbiote.jpg",
+    "scryfall": "https://scryfall.com/card/scg/133/wirewood-symbiote"
+  },
+  "Withered Wretch": {
+    "manaCost": "{B}{B}",
+    "type": "Creature — Zombie Cleric",
+    "oracleText": "{1}: Exile target card from a graveyard.",
+    "power": "2",
+    "toughness": "2",
+    "setCode": "lgn",
+    "image": "assets/cards/withered-wretch.jpg",
+    "scryfall": "https://scryfall.com/card/lgn/86/withered-wretch"
+  },
+  "Wrath of God": {
+    "manaCost": "{2}{W}{W}",
+    "type": "Sorcery",
+    "oracleText": "Destroy all creatures. They can't be regenerated.",
+    "setCode": "7ed",
+    "image": "assets/cards/wrath-of-god.jpg",
+    "scryfall": "https://scryfall.com/card/7ed/57%E2%98%85/wrath-of-god"
+  },
+  "Xantid Swarm": {
+    "manaCost": "{G}",
+    "type": "Creature — Insect",
+    "oracleText": "Flying\nWhenever this creature attacks, defending player can't cast spells this turn.",
+    "power": "0",
+    "toughness": "1",
+    "setCode": "scg",
+    "image": "assets/cards/xantid-swarm.jpg",
+    "scryfall": "https://scryfall.com/card/scg/135/xantid-swarm"
+  },
+  "Zombie Infestation": {
+    "manaCost": "{1}{B}",
+    "type": "Enchantment",
+    "oracleText": "Discard two cards: Create a 2/2 black Zombie creature token.",
+    "setCode": "ody",
+    "image": "assets/cards/zombie-infestation.jpg",
+    "scryfall": "https://scryfall.com/card/ody/170/zombie-infestation"
+  }
+}

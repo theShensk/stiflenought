@@ -1,0 +1,1020 @@
+{
+  "stiflenought-mirror": {
+    "name": "Stiflenought mirror",
+    "aliases": [
+      "Mirror",
+      "Stiflenaught",
+      "Dreadnought",
+      "Shrimp"
+    ],
+    "archetype": "Stiflenought mirror",
+    "strategy": "Portent, Gush and Stifle signal a fight over a 12/12 or lethal storm.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Brain Freeze": 2,
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Phyrexian Dreadnought": 1,
+        "Daze": 2,
+        "Peek": 1,
+        "Powder Keg": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Wait for them to move. Annul the 12/12 itself. Count both players' spells before fighting over a counter.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Annul"
+      },
+      {
+        "card": "Chain of Vapor"
+      },
+      {
+        "card": "Dominate"
+      },
+      {
+        "card": "Brain Freeze"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "sligh": {
+    "name": "Sligh",
+    "aliases": [
+      "Burn",
+      "Mono Red"
+    ],
+    "archetype": "Mono-red burn",
+    "strategy": "Jackal Pup and Grim Lavamancer chip away before Fireblast finishes you.",
+    "sideboard": {
+      "in": {
+        "Blue Elemental Blast": 2,
+        "Hydroblast": 2,
+        "Essence Flare": 2
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Flash of Insight": 2,
+        "Thwart": 1,
+        "Powder Keg": 1,
+        "Opt": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Race game one. After boarding, Peek before tapping out. Even at zero mana they can cast Mogg Salvage.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Overload"
+      },
+      {
+        "card": "Mogg Salvage"
+      },
+      {
+        "card": "Pyroblast"
+      },
+      {
+        "card": "Red Elemental Blast"
+      },
+      {
+        "card": "Threaten"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "enchantress": {
+    "name": "Enchantress",
+    "aliases": [],
+    "archetype": "Enchantment combo",
+    "strategy": "Enchantress's Presence draws into Solitary Confinement and Opalescence.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Brain Freeze": 2,
+        "Essence Flare": 3,
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Phyrexian Dreadnought": 4,
+        "Daze": 2,
+        "Vision Charm": 2,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Flare Xantid Swarm before combat. Clear Solitary Confinement before targeting them with Freeze.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Xantid Swarm"
+      },
+      {
+        "card": "Gaea's Blessing"
+      },
+      {
+        "card": "Orim's Chant"
+      },
+      {
+        "card": "Abeyance"
+      },
+      {
+        "card": "Replenish"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "elves": {
+    "name": "Elves",
+    "aliases": [],
+    "archetype": "Green creature combo",
+    "strategy": "Priest of Titania and Wirewood Symbiote make mana for Survival of the Fittest.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Essence Flare": 3
+      },
+      "out": {
+        "Flash of Insight": 2,
+        "Daze": 2,
+        "Brain Freeze": 1,
+        "Thwart": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Race immediately. Flare Priest of Titania before it untaps. Annul Survival and watch for Symbiote saving an Elf.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Nantuko Vigilante"
+      },
+      {
+        "card": "Naturalize"
+      },
+      {
+        "card": "Crumble"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "goblins": {
+    "name": "Goblins",
+    "aliases": [],
+    "archetype": "Tribal aggro",
+    "strategy": "Goblin Lackey cheats creatures into play. Warchief gives the swarm haste.",
+    "sideboard": {
+      "in": {
+        "Blue Elemental Blast": 2,
+        "Hydroblast": 2,
+        "Essence Flare": 3
+      },
+      "out": {
+        "Powder Keg": 1,
+        "Flash of Insight": 2,
+        "Thwart": 1,
+        "Brain Freeze": 1,
+        "Peek": 1,
+        "Foil": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Stop Lackey before damage. Stifle its trigger if needed. Save a second answer for Goblin Tinkerer.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Goblin Tinkerer"
+      },
+      {
+        "card": "Overload"
+      },
+      {
+        "card": "Mogg Salvage"
+      },
+      {
+        "card": "Threaten"
+      },
+      {
+        "card": "Pyroblast"
+      },
+      {
+        "card": "Naturalize",
+        "condition": "green"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "naya-terrageddon": {
+    "name": "Naya Terrageddon",
+    "aliases": [],
+    "archetype": "Green / white / red",
+    "strategy": "Mox Diamond powers out Armageddon. Lands in the graveyard grow Terravore.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Back to Basics": 2
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Thwart": 1,
+        "Daze": 2,
+        "Flash of Insight": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Counter Sylvan Library if you can spare the cards. Gush in response to Armageddon to save two Islands.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Aura of Silence"
+      },
+      {
+        "card": "Hidden Gibbons"
+      },
+      {
+        "card": "Reprisal"
+      },
+      {
+        "card": "Pyroblast"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "4c-terrageddon": {
+    "name": "4C Terrageddon",
+    "aliases": [
+      "Four Colour Terrageddon"
+    ],
+    "archetype": "Four-colour land destruction",
+    "strategy": "Terravore and Armageddon with blue for Meddling Mage, often in the main deck.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Back to Basics": 2,
+        "Essence Flare": 2
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Thwart": 1,
+        "Daze": 2,
+        "Flash of Insight": 2,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Check what Mage named before spending removal. Flare takes two upkeeps to kill it. Trap tapped dual-colour lands with B2B.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Aura of Silence"
+      },
+      {
+        "card": "Hidden Gibbons"
+      },
+      {
+        "card": "Pyroblast"
+      }
+    ],
+    "threatSource": "ai"
+  },
+  "gw-oath-ponza": {
+    "name": "GW Oath Ponza",
+    "aliases": [],
+    "archetype": "Green / white mana denial",
+    "strategy": "Sphere of Resistance and Rishadan Port tax your mana. Oath of Druids punishes a lone creature.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Back to Basics": 2,
+        "Essence Flare": 3
+      },
+      "out": {
+        "Phyrexian Dreadnought": 1,
+        "Stifle": 1,
+        "Brain Freeze": 1,
+        "Daze": 2,
+        "Foil": 2,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Annul Sphere first. Flare Glowrider before committing. Budget an extra mana for each free spell while taxed.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Glowrider"
+      },
+      {
+        "card": "Choke"
+      },
+      {
+        "card": "Seal of Cleansing"
+      },
+      {
+        "card": "Aura of Silence"
+      },
+      {
+        "card": "Reprisal"
+      },
+      {
+        "card": "Call of the Herd"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "gr-oath-ponza": {
+    "name": "GR Oath Ponza",
+    "aliases": [],
+    "archetype": "Green / red mana denial",
+    "strategy": "Stone Rain and Sphere of Resistance delay your combo while Oath of Druids finds threats.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Back to Basics": 2
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Flash of Insight": 1,
+        "Peek": 1,
+        "Foil": 2
+      }
+    },
+    "notes": [
+      {
+        "text": "Play faster than against GW. Keep Daze for Sphere and a spare Stifle for their Oath trigger.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Naturalize"
+      },
+      {
+        "card": "Red Elemental Blast"
+      },
+      {
+        "card": "Pyroblast"
+      },
+      {
+        "card": "Hidden Gibbons"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "moneyball-black": {
+    "name": "Moneyball Black",
+    "aliases": [],
+    "archetype": "Mono-black discard",
+    "strategy": "Dark Ritual powers out Hypnotic Specter. Duress and Cabal Therapy strip your hand.",
+    "sideboard": {
+      "in": {
+        "Back to Basics": 2,
+        "Chain of Vapor": 1,
+        "Essence Flare": 3
+      },
+      "out": {
+        "Phyrexian Dreadnought": 1,
+        "Stifle": 1,
+        "Foil": 2,
+        "Brain Freeze": 1,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Keep a functional seven. Portent them when they are empty-handed. Remove Specter before it empties your hand.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Smother"
+      },
+      {
+        "card": "Diabolic Edict"
+      },
+      {
+        "card": "Snuff Out"
+      },
+      {
+        "card": "Powder Keg"
+      },
+      {
+        "card": "Plaguebearer"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "mono-black-clerics": {
+    "name": "Mono-Black Clerics",
+    "aliases": [
+      "Mono-B Clerics"
+    ],
+    "archetype": "Mono-black sacrifice",
+    "strategy": "Rotlung Reanimator replaces dead Clerics with Zombies. Dark Supplicant finds Scion of Darkness.",
+    "sideboard": {
+      "in": {
+        "Chain of Vapor": 1,
+        "Essence Flare": 3
+      },
+      "out": {
+        "Foil": 2,
+        "Brain Freeze": 1,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Counter Rotlung before trading creatures. Stifle Dark Supplicant after the three Clerics are sacrificed.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Smother"
+      },
+      {
+        "card": "Diabolic Edict"
+      },
+      {
+        "card": "Hypnotic Specter"
+      }
+    ],
+    "threatSource": "ai"
+  },
+  "pit-rack": {
+    "name": "Pit Rack",
+    "aliases": [],
+    "archetype": "Black discard",
+    "strategy": "Bottomless Pit empties hands. The Rack punishes you for holding fewer than three cards.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Back to Basics": 2
+      },
+      "out": {
+        "Foil": 2,
+        "Daze": 1,
+        "Brain Freeze": 1,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Annul The Rack. With its trigger pending, Gush back two Islands and draw two to reduce damage.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Powder Keg"
+      },
+      {
+        "card": "Smother"
+      },
+      {
+        "card": "Withered Wretch"
+      }
+    ],
+    "threatSource": "ai"
+  },
+  "replenish": {
+    "name": "Replenish",
+    "aliases": [],
+    "archetype": "Blue / white combo",
+    "strategy": "Attunement stocks the graveyard. Replenish returns Opalescence and Parallax Wave together.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Brain Freeze": 2,
+        "Essence Flare": 3,
+        "Back to Basics": 1
+      },
+      "out": {
+        "Phyrexian Dreadnought": 4,
+        "Stifle": 4,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Leave their graveyard alone until lethal. Counter Opalescence or a Replenish that brings it back. Flare Mage early.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Meddling Mage"
+      },
+      {
+        "card": "Exalted Angel"
+      },
+      {
+        "card": "Defense Grid"
+      },
+      {
+        "card": "Orim's Chant"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "landstill": {
+    "name": "Landstill",
+    "aliases": [],
+    "archetype": "Blue / white control",
+    "strategy": "Mishra's Factory attacks under Standstill. Casting into it gives them three cards.",
+    "sideboard": {
+      "in": {
+        "Annul": 2,
+        "Back to Basics": 2,
+        "Essence Flare": 2,
+        "Brain Freeze": 2
+      },
+      "out": {
+        "Phyrexian Dreadnought": 2,
+        "Stifle": 1,
+        "Daze": 2,
+        "Foil": 2,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Make land drops. Counter Standstill. Stifle a large Decree's Soldier trigger. Freeze after the fight.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Annul"
+      },
+      {
+        "card": "Meddling Mage"
+      },
+      {
+        "card": "Exalted Angel"
+      },
+      {
+        "card": "Seal of Cleansing"
+      },
+      {
+        "card": "Aura of Silence"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "uw-web-control": {
+    "name": "UW Web Control",
+    "aliases": [
+      "UW Control"
+    ],
+    "archetype": "Blue / white control",
+    "strategy": "Tsabo's Web disrupts utility lands. Decree of Justice makes Soldiers through cycling.",
+    "sideboard": {
+      "in": {
+        "Essence Flare": 3,
+        "Brain Freeze": 2
+      },
+      "out": {
+        "Phyrexian Dreadnought": 1,
+        "Stifle": 1,
+        "Daze": 2,
+        "Foil": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Keep Stifle for the Soldier trigger from cycling Decree. Save Flare for Mage and build a lethal Freeze turn.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Meddling Mage"
+      },
+      {
+        "card": "Exalted Angel"
+      },
+      {
+        "card": "Annul"
+      }
+    ],
+    "threatSource": "ai"
+  },
+  "ub-psychatog": {
+    "name": "UB Psychatog",
+    "aliases": [
+      "Tog"
+    ],
+    "archetype": "Blue / black control",
+    "strategy": "Accumulated Knowledge and Gush fuel a lethal Psychatog attack.",
+    "sideboard": {
+      "in": {
+        "Brain Freeze": 2,
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Phyrexian Dreadnought": 1,
+        "Daze": 2
+      }
+    },
+    "notes": [
+      {
+        "text": "Avoid partial mill. Every two cards can pump Tog. Chain it after they spend resources, before combat damage.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Annul"
+      },
+      {
+        "card": "Powder Keg"
+      },
+      {
+        "card": "Dominate"
+      },
+      {
+        "card": "Control Magic"
+      },
+      {
+        "card": "Diabolic Edict"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "stasis": {
+    "name": "Stasis",
+    "aliases": [],
+    "archetype": "Blue prison",
+    "strategy": "Forsaken City sustains Stasis while Black Vise punishes a full hand.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Brain Freeze": 2,
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Phyrexian Dreadnought": 3,
+        "Daze": 2,
+        "Peek": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Annul Black Vise. Stifle Forsaken City's untap trigger if it cuts off upkeep mana. Save Stifle for Blessing if needed.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Brain Freeze"
+      },
+      {
+        "card": "Gaea's Blessing"
+      },
+      {
+        "card": "Mana Short"
+      },
+      {
+        "card": "Annul"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "full-english-breakfast": {
+    "name": "Full English Breakfast",
+    "aliases": [
+      "FEB"
+    ],
+    "archetype": "FEB · Survival combo",
+    "strategy": "Hermit Druid and Survival set up Volrath's Shapeshifter by changing the top of the graveyard.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Essence Flare": 3,
+        "Back to Basics": 1
+      },
+      "out": {
+        "Powder Keg": 1,
+        "Daze": 2,
+        "Flash of Insight": 2,
+        "Peek": 1,
+        "Brain Freeze": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Race while they tutor. Annul Survival. Flare Hermit Druid before it untaps or Stifle the activation.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Xantid Swarm"
+      },
+      {
+        "card": "Uktabi Orangutan"
+      },
+      {
+        "card": "Naturalize"
+      },
+      {
+        "card": "Duress"
+      },
+      {
+        "card": "Swords to Plowshares"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "grow-a-tog": {
+    "name": "Grow-a-Tog",
+    "aliases": [
+      "GAT"
+    ],
+    "archetype": "GAT · Tempo",
+    "strategy": "Cheap spells grow Quirion Dryad and stock the graveyard for Psychatog.",
+    "sideboard": {
+      "in": {
+        "Brain Freeze": 2,
+        "Back to Basics": 2,
+        "Chain of Vapor": 1,
+        "Essence Flare": 2
+      },
+      "out": {
+        "Phyrexian Dreadnought": 2,
+        "Vision Charm": 1,
+        "Daze": 2,
+        "Peek": 1,
+        "Foil": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Chain resets a large Dryad. Hold Freeze for lethal against Tog. If you see no Mage, reconsider the Flares.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Gaea's Blessing"
+      },
+      {
+        "card": "Seal of Cleansing"
+      },
+      {
+        "card": "Aura of Silence"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "bw-control": {
+    "name": "BW Control",
+    "aliases": [],
+    "archetype": "Black / white control",
+    "strategy": "Gerrard's Verdict and Wrath of God buy time for Decree of Justice or Eternal Dragon.",
+    "sideboard": {
+      "in": {
+        "Brain Freeze": 2,
+        "Annul": 3,
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Phyrexian Dreadnought": 4,
+        "Daze": 2
+      }
+    },
+    "notes": [
+      {
+        "text": "Let their removal sit dead. Build a lethal Freeze turn. If Duress would take your only Freeze, cast it in response.",
+        "source": "primer"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Aura of Silence"
+      },
+      {
+        "card": "Gaea's Blessing",
+        "condition": "rare"
+      }
+    ],
+    "threatSource": "primer"
+  },
+  "ug-gw-madness": {
+    "name": "UG / GW Madness",
+    "aliases": [
+      "UG Madness",
+      "GW Madness"
+    ],
+    "archetype": "Blue-green or green-white",
+    "strategy": "Wild Mongrel discards Arrogant Wurm for a discount. UG has Circular Logic. GW has Swords to Plowshares.",
+    "sideboard": {
+      "in": {
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Brain Freeze": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Bounce a Wurm token permanently. Against UG, leave mana to pay for Circular Logic or wait for a tap-out.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Naturalize"
+      },
+      {
+        "card": "Waterfront Bouncer",
+        "condition": "UG"
+      },
+      {
+        "card": "Disenchant",
+        "condition": "GW"
+      }
+    ],
+    "threatSource": "ai"
+  },
+  "zims": {
+    "name": "ZIMS",
+    "aliases": [
+      "Wild Mongrel",
+      "Zombie Infestation Madness Survival"
+    ],
+    "archetype": "Zombie Infestation / Madness / Survival",
+    "strategy": "Zombie Infestation turns recurring Squee cards into tokens. Survival of the Fittest finds answers.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Thwart": 1,
+        "Brain Freeze": 1,
+        "Peek": 1,
+        "Daze": 1
+      }
+    },
+    "notes": [
+      {
+        "text": "Annul Survival or Zombie Infestation. Bounce a Zombie token before blocks to push through trample damage.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Smother"
+      },
+      {
+        "card": "Nantuko Vigilante"
+      },
+      {
+        "card": "Cabal Therapy"
+      }
+    ],
+    "threatSource": "ai"
+  },
+  "tinker-fling": {
+    "name": "Tinker Fling",
+    "aliases": [
+      "Devourer"
+    ],
+    "archetype": "Devourer combo",
+    "strategy": "Tinker finds Phyrexian Devourer. They grow it and cast Fling before its sacrifice trigger resolves.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Back to Basics": 2,
+        "Essence Flare": 2
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Flash of Insight": 2,
+        "Thwart": 1,
+        "Peek": 1,
+        "Daze": 2
+      }
+    },
+    "notes": [
+      {
+        "text": "Counter Tinker itself. Annul cannot hit a tutored artifact. Once Fling is cast the creature is already gone.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Defense Grid"
+      },
+      {
+        "card": "Annul"
+      },
+      {
+        "card": "Rushing River"
+      },
+      {
+        "card": "Pyroblast"
+      }
+    ],
+    "threatSource": "ai"
+  },
+  "the-rock": {
+    "name": "The Rock",
+    "aliases": [],
+    "archetype": "Black / green midrange",
+    "strategy": "Wall of Blossoms and Cabal Therapy grind out cards. Pernicious Deed resets the board.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Back to Basics": 2
+      },
+      "out": {
+        "Daze": 2,
+        "Brain Freeze": 1,
+        "Foil": 2
+      }
+    },
+    "notes": [
+      {
+        "text": "Annul Deed on the stack. If it resolves, Stifle the activation after they sacrifice it. Watch for Edict.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Naturalize"
+      },
+      {
+        "card": "Diabolic Edict"
+      },
+      {
+        "card": "Vendetta"
+      },
+      {
+        "card": "Gaea's Blessing"
+      }
+    ],
+    "threatSource": "ai"
+  },
+  "deadguy-ale": {
+    "name": "Deadguy Ale",
+    "aliases": [],
+    "archetype": "Black / white aggro",
+    "strategy": "Dark Ritual into Hypnotic Specter pressures your hand. Vindicate can destroy an Island.",
+    "sideboard": {
+      "in": {
+        "Essence Flare": 3
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Foil": 2
+      }
+    },
+    "notes": [
+      {
+        "text": "Keep seven when possible. Flare Specter early. Hold Charm for Swords and keep an Island in reserve for land denial.",
+        "source": "ai"
+      }
+    ],
+    "watchOutFor": [
+      {
+        "card": "Diabolic Edict"
+      },
+      {
+        "card": "Disenchant"
+      },
+      {
+        "card": "Swords to Plowshares"
+      }
+    ],
+    "threatSource": "ai"
+  }
+}
