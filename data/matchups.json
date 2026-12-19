@@ -1,6 +1,7 @@
 {
   "stiflenought-mirror": {
     "name": "Stiflenought mirror",
+    "favourability": "Even",
     "aliases": [
       "Mirror",
       "Stiflenaught",
@@ -46,6 +47,7 @@
   },
   "sligh": {
     "name": "Sligh",
+    "favourability": "Favourable",
     "aliases": [
       "Burn",
       "Mono Red"
@@ -93,6 +95,7 @@
   },
   "enchantress": {
     "name": "Enchantress",
+    "favourability": "Slightly unfavourable",
     "aliases": [],
     "archetype": "Enchantment combo",
     "strategy": "Enchantress's Presence draws into Solitary Confinement and Opalescence.",
@@ -137,6 +140,7 @@
   },
   "elves": {
     "name": "Elves",
+    "favourability": "Unfavourable",
     "aliases": [],
     "archetype": "Green creature combo",
     "strategy": "Priest of Titania and Wirewood Symbiote make mana for Survival of the Fittest.",
@@ -173,6 +177,7 @@
   },
   "goblins": {
     "name": "Goblins",
+    "favourability": "Fairly even",
     "aliases": [],
     "archetype": "Tribal aggro",
     "strategy": "Goblin Lackey cheats creatures into play. Warchief gives the swarm haste.",
@@ -222,6 +227,7 @@
   },
   "naya-terrageddon": {
     "name": "Naya Terrageddon",
+    "favourability": "Slightly unfavourable",
     "aliases": [],
     "archetype": "Green / white / red",
     "strategy": "Mox Diamond powers out Armageddon. Lands in the graveyard grow Terravore.",
@@ -261,6 +267,7 @@
   },
   "4c-terrageddon": {
     "name": "4C Terrageddon",
+    "favourability": "Unfavourable",
     "aliases": [
       "Four Colour Terrageddon"
     ],
@@ -301,6 +308,7 @@
   },
   "gw-oath-ponza": {
     "name": "GW Oath Ponza",
+    "favourability": "Even to slightly favourable",
     "aliases": [],
     "archetype": "Green / white mana denial",
     "strategy": "Sphere of Resistance and Rishadan Port tax your mana. Oath of Druids punishes a lone creature.",
@@ -349,6 +357,7 @@
   },
   "gr-oath-ponza": {
     "name": "GR Oath Ponza",
+    "favourability": "Even to slightly favourable",
     "aliases": [],
     "archetype": "Green / red mana denial",
     "strategy": "Stone Rain and Sphere of Resistance delay your combo while Oath of Druids finds threats.",
@@ -384,10 +393,12 @@
         "card": "Hidden Gibbons"
       }
     ],
-    "threatSource": "primer"
+    "threatSource": "primer",
+    "ratingNote": "The primer rates Oath Ponza as a group and calls GR the easiest version."
   },
   "moneyball-black": {
     "name": "Moneyball Black",
+    "favourability": "Slightly unfavourable",
     "aliases": [],
     "archetype": "Mono-black discard",
     "strategy": "Dark Ritual powers out Hypnotic Specter. Duress and Cabal Therapy strip your hand.",
@@ -432,6 +443,7 @@
   },
   "mono-black-clerics": {
     "name": "Mono-Black Clerics",
+    "favourability": "Slightly unfavourable",
     "aliases": [
       "Mono-B Clerics"
     ],
@@ -469,6 +481,7 @@
   },
   "pit-rack": {
     "name": "Pit Rack",
+    "favourability": "Even",
     "aliases": [],
     "archetype": "Black discard",
     "strategy": "Bottomless Pit empties hands. The Rack punishes you for holding fewer than three cards.",
@@ -505,6 +518,7 @@
   },
   "replenish": {
     "name": "Replenish",
+    "favourability": "Favourable",
     "aliases": [],
     "archetype": "Blue / white combo",
     "strategy": "Attunement stocks the graveyard. Replenish returns Opalescence and Parallax Wave together.",
@@ -545,6 +559,7 @@
   },
   "landstill": {
     "name": "Landstill",
+    "favourability": "Even",
     "aliases": [],
     "archetype": "Blue / white control",
     "strategy": "Mishra's Factory attacks under Standstill. Casting into it gives them three cards.",
@@ -590,6 +605,7 @@
   },
   "uw-web-control": {
     "name": "UW Web Control",
+    "favourability": "Even",
     "aliases": [
       "UW Control"
     ],
@@ -628,6 +644,7 @@
   },
   "ub-psychatog": {
     "name": "UB Psychatog",
+    "favourability": "Favourable",
     "aliases": [
       "Tog"
     ],
@@ -670,6 +687,7 @@
   },
   "stasis": {
     "name": "Stasis",
+    "favourability": "Depends on build",
     "aliases": [],
     "archetype": "Blue prison",
     "strategy": "Forsaken City sustains Stasis while Black Vise punishes a full hand.",
@@ -705,10 +723,12 @@
         "card": "Annul"
       }
     ],
-    "threatSource": "primer"
+    "threatSource": "primer",
+    "ratingNote": "Slightly favourable without Gaea’s Blessing, unfavourable with it."
   },
   "full-english-breakfast": {
     "name": "Full English Breakfast",
+    "favourability": "Favourable",
     "aliases": [
       "FEB"
     ],
@@ -755,6 +775,7 @@
   },
   "grow-a-tog": {
     "name": "Grow-a-Tog",
+    "favourability": "Unfavourable",
     "aliases": [
       "GAT"
     ],
@@ -796,6 +817,7 @@
   },
   "bw-control": {
     "name": "BW Control",
+    "favourability": "Slightly favourable",
     "aliases": [],
     "archetype": "Black / white control",
     "strategy": "Gerrard's Verdict and Wrath of God buy time for Decree of Justice or Eternal Dragon.",
@@ -829,6 +851,7 @@
   },
   "ug-gw-madness": {
     "name": "UG / GW Madness",
+    "favourability": "Unrated",
     "aliases": [
       "UG Madness",
       "GW Madness"
@@ -866,6 +889,7 @@
   },
   "zims": {
     "name": "ZIMS",
+    "favourability": "Unrated",
     "aliases": [
       "Wild Mongrel",
       "Zombie Infestation Madness Survival"
@@ -905,6 +929,7 @@
   },
   "tinker-fling": {
     "name": "Tinker Fling",
+    "favourability": "Unrated",
     "aliases": [
       "Devourer"
     ],
@@ -948,6 +973,7 @@
   },
   "the-rock": {
     "name": "The Rock",
+    "favourability": "Unrated",
     "aliases": [],
     "archetype": "Black / green midrange",
     "strategy": "Wall of Blossoms and Cabal Therapy grind out cards. Pernicious Deed resets the board.",
@@ -986,6 +1012,7 @@
   },
   "deadguy-ale": {
     "name": "Deadguy Ale",
+    "favourability": "Unrated",
     "aliases": [],
     "archetype": "Black / white aggro",
     "strategy": "Dark Ritual into Hypnotic Specter pressures your hand. Vindicate can destroy an Island.",
