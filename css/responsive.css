@@ -1,0 +1,53 @@
+@media (max-width: 730px) {
+  main {
+    padding: 14px;
+  }
+  header {
+    padding-bottom: 12px;
+    font-size: 17px;
+  }
+  header small {
+    font-size: 9px;
+  }
+  .layout {
+    display: block;
+    margin-top: 12px;
+  }
+  #list {
+    display: none;
+  }
+  aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  select {
+    display: block;
+  }
+  input,
+  select {
+    padding: 10px;
+    min-width: 0;
+  }
+  h1 {
+    font-size: 32px;
+  }
+  .grid {
+    gap: 7px;
+  }
+  .grid section {
+    padding: 10px 3px;
+  }
+  .grid button {
+    font-size: 13px;
+    gap: 6px;
+    padding: 6px;
+  }
+  section {
+    padding: 12px;
+  }
+  body {
+    font-size: 14px;
+  }
+}

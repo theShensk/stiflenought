@@ -17,9 +17,29 @@ The swaps assume the primer’s 75 cards. The mirror intentionally goes to 61 ca
 
 ## Technology
 
-The GitHub Pages build is a single `index.html` file with HTML5, responsive CSS Grid and Flexbox, and vanilla JavaScript. Matchup data, card text and JPEG images are embedded in the file. Search, checklists and card previews run in the browser without a framework, backend, package manager or live API calls.
+GitHub Pages serves static HTML, responsive CSS and vanilla JavaScript modules. The app uses relative paths so it also works under the repository’s Pages subdirectory. It fetches local JSON files and loads each card image when you open its preview. There’s no backend, framework, live card API or build step.
 
-To use it offline, download [index.html](https://raw.githubusercontent.com/theShensk/stiflenought/main/index.html) and open the saved file in a browser. No build step or local server is required.
+### Run locally
+
+From the repository root, run `python -m http.server 8080 --bind 127.0.0.1` and open [localhost:8080](http://localhost:8080/). Opening the HTML directly may block JavaScript modules and JSON requests.
+
+For a self-contained offline copy, download the [original v3 index.html](https://raw.githubusercontent.com/theShensk/stiflenought/9f96008bbc410226b63d09ed3566cd1a3bd67146/index.html) and open the saved file in your browser. That snapshot won’t include later updates.
+
+### Editing the guide
+
+| Path | Contents |
+| --- | --- |
+| `index.html` | Page layout, matchup template and card dialog |
+| `css/` | Base styles and mobile overrides |
+| `js/` | Application startup, search, checklist and preview modules |
+| `data/matchups.json` | One object per deck with its strategy, swaps, threats and attributed notes |
+| `data/decklist.json` | Main deck and sideboard quantities used by the validator |
+| `data/cards.json` and `assets/cards/` | Card metadata and old-border JPEGs |
+| `data/aliases.json` | Shorthand used to link card names in the guide |
+
+Use exact card names for swaps and threats. Mark supplemental notes with `"source": "ai"` and inferred threat lists with `"threatSource": "ai"` to display the asterisk.
+
+Run `node tests/validate.mjs` with Node 22.12+ to check deck size, available copies, post-board totals, card references, image files and common searches. No package installation is required.
 
 ## Credits and sources
 

@@ -1,0 +1,294 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0c1320;
+  color: #eef4fa;
+  font:
+    15px/1.45 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 1020px;
+  margin: auto;
+  padding: 22px;
+}
+header,
+.flex,
+h3,
+button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #283547;
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.6px;
+}
+svg {
+  width: 36px;
+}
+small,
+h3,
+summary {
+  font: 700 11px/1.5 monospace;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  color: #99b6db;
+}
+header small,
+#reset {
+  margin-left: auto;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 248px 1fr;
+  gap: 30px;
+  margin-top: 22px;
+}
+input,
+select,
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+input,
+select {
+  width: 100%;
+  background: #172339;
+  border: 1px solid #33465f;
+  border-radius: 9px;
+  padding: 12px;
+  font-size: 16px;
+}
+input {
+  cursor: text;
+}
+#list {
+  overflow: auto;
+  max-height: 72vh;
+  margin-top: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #384a63 transparent;
+}
+button {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+button:hover {
+  background: #1f3047;
+}
+button.active {
+  background: #254375;
+  color: white;
+}
+#list button {
+  justify-content: space-between;
+}
+#list button span {
+  color: #9bbcde;
+  font: 12px monospace;
+}
+h1 {
+  font: normal 40px Georgia;
+  margin: 4px 0;
+}
+p {
+  margin: 5px 0;
+  color: #c3cfe1;
+}
+section,
+details {
+  background: #141f30;
+  border: 1px solid #29384d;
+  border-radius: 13px;
+  padding: 15px;
+  margin-top: 14px;
+}
+h3 {
+  margin: 0 0 8px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.grid section {
+  padding: 12px 8px;
+}
+.grid h3 {
+  padding: 0 8px;
+  color: var(--c);
+}
+.grid button {
+  padding: 7px;
+  line-height: 1.3;
+}
+.grid b {
+  display: grid;
+  place-items: center;
+  background: #263448;
+  color: var(--c);
+  border-radius: 6px;
+  min-width: 25px;
+  height: 25px;
+}
+.grid button[aria-pressed="true"] {
+  opacity: 0.55;
+  text-decoration: line-through;
+}
+.grid button[aria-pressed="true"] b {
+  background: var(--c);
+  color: #102030;
+}
+.hint,
+footer {
+  font-size: 12px;
+  color: #a2b5cd;
+  margin-top: 10px;
+}
+#reset,
+a {
+  width: auto;
+  color: #a6caff;
+  padding: 4px;
+  font-size: inherit;
+}
+.chip {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #312b28;
+  color: #ffd598;
+  font-size: 14px;
+  margin: 3px 4px 2px 0;
+}
+summary {
+  cursor: pointer;
+}
+footer {
+  line-height: 1.8;
+}
+select {
+  display: none;
+}
+#empty {
+  padding: 20px 0;
+}
+details p {
+  font-size: 14px;
+  margin-top: 10px;
+}
+.row {
+  display: flex;
+  align-items: center;
+}
+.grid .qty {
+  width: auto;
+  padding: 6px;
+}
+.grid .card {
+  padding: 8px 3px;
+  flex: 1;
+}
+.row:has([aria-pressed="true"]) .card {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.ref {
+  display: inline;
+  width: auto;
+  color: #b4d7ff;
+  padding: 0;
+  border-bottom: 1px dotted #7495bc;
+  border-radius: 0;
+  font: inherit;
+}
+.chip {
+  width: auto;
+  cursor: pointer;
+}
+.chip:hover,
+.ref:hover {
+  color: white;
+}
+dialog {
+  margin: 0 0 0 auto;
+  inset: 0;
+  width: min(405px, 100vw);
+  height: 100dvh;
+  max-width: 100%;
+  max-height: 100dvh;
+  border: none;
+  background: #141f30;
+  color: white;
+  padding: 20px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+dialog[open] {
+  animation: slide 0.2s ease-out;
+}
+dialog::backdrop {
+  background: #030a18bd;
+}
+dialog img {
+  width: 100%;
+  max-height: 48dvh;
+  object-fit: contain;
+  margin: 14px auto 0;
+  border-radius: 14px;
+}
+dialog h2 {
+  font: 27px Georgia;
+  margin: 0;
+}
+#cost {
+  color: #91d5ff;
+  font-weight: bold;
+}
+#rules {
+  white-space: pre-line;
+  margin: 15px 0;
+  color: white;
+}
+#close {
+  width: auto;
+  margin-left: auto;
+  background: #243854;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+@keyframes slide {
+  from {
+    transform: translateX(100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  dialog[open] {
+    animation: none;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+.incoming {
+  --c: #74e4bb;
+}
+.outgoing {
+  --c: #ff9b9f;
+}
+.threats h3 {
+  color: #ffcd86;
+}
