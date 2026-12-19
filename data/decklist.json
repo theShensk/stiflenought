@@ -1,0 +1,30 @@
+{
+  "main": {
+    "Island": 17,
+    "Phyrexian Dreadnought": 4,
+    "Stifle": 4,
+    "Vision Charm": 4,
+    "Gush": 4,
+    "Portent": 4,
+    "Opt": 4,
+    "Counterspell": 4,
+    "Foil": 4,
+    "Daze": 2,
+    "Thwart": 1,
+    "Impulse": 2,
+    "Peek": 1,
+    "Flash of Insight": 2,
+    "Chain of Vapor": 1,
+    "Powder Keg": 1,
+    "Brain Freeze": 1
+  },
+  "sideboard": {
+    "Annul": 3,
+    "Back to Basics": 2,
+    "Blue Elemental Blast": 2,
+    "Hydroblast": 2,
+    "Essence Flare": 3,
+    "Chain of Vapor": 1,
+    "Brain Freeze": 2
+  }
+}
