@@ -25,7 +25,18 @@
     },
     "notes": [
       {
-        "text": "Wait for them to move. Annul the 12/12 itself. Count both players' spells before fighting over a counter.",
+        "category": "Plan",
+        "text": "Build toward a mill finish. Make land drops, avoid discarding at cleanup and let them commit first. Play briskly to leave time for game three.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Counter Phyrexian Dreadnought itself. There are fewer copies than enablers. Count spells from both players before starting a counter war.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Annul handles their artifact. Keep Stifle for the Brain Freeze storm trigger. If they steal your creature with Dominate, Chain of Vapor can return it to your hand.",
         "source": "primer"
       }
     ],
@@ -70,7 +81,18 @@
     },
     "notes": [
       {
-        "text": "Race game one. After boarding, Peek before tapping out. Even at zero mana they can cast Mogg Salvage.",
+        "category": "Plan",
+        "text": "Look for two lands, Phyrexian Dreadnought and an enabler. Get the 12/12 down quickly in game one, even without backup.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Track your life against Fireblast. Keep Daze available when they tap out, since their last burn spell can cost no mana.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Peek before committing. Mogg Salvage can be free even when every Mountain is tapped. Hold a blue blast for artifact removal or a Pyroblast aimed at your enabler.",
         "source": "primer"
       }
     ],
@@ -115,7 +137,18 @@
     },
     "notes": [
       {
-        "text": "Flare Xantid Swarm before combat. Clear Solitary Confinement before targeting them with Freeze.",
+        "category": "Plan",
+        "text": "Let them draw into a smaller library while you protect against Opalescence. Watch for Replenish returning the enchantments you countered.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "With one draw engine or fewer, Solitary Confinement can run them out of cards. With two, counter it or plan to bounce it before targeting them.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "All four 12/12s leave. Annul Enchantress's Presence, remove Xantid Swarm before combat and save Stifle for the Gaea's Blessing trigger on your Brain Freeze turn.",
         "source": "primer"
       }
     ],
@@ -158,8 +191,19 @@
     },
     "notes": [
       {
-        "text": "Race immediately. Flare Priest of Titania before it untaps. Annul Survival and watch for Symbiote saving an Elf.",
-        "source": "ai"
+        "category": "Plan",
+        "text": "Get the 12/12 down immediately. Waiting for protection can give Priest of Titania enough time to put the game out of reach.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Use Essence Flare on Wirewood Symbiote first. It can rescue another Elf you target. Powder Keg at one clears their small creatures but also destroys your 12/12.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Annul Survival of the Fittest. Watch face-down creatures with three mana available. Stifle the destruction trigger when Nantuko Vigilante turns face up.",
+        "source": "primer"
       }
     ],
     "watchOutFor": [
@@ -198,7 +242,18 @@
     },
     "notes": [
       {
-        "text": "Stop Lackey before damage. Stifle its trigger if needed. Save a second answer for Goblin Tinkerer.",
+        "category": "Plan",
+        "text": "Stop Goblin Lackey or Stifle its damage trigger. Get your 12/12 attacking before their board forces you to keep it back.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Without Goblin Tinkerer, prefer Stifle so your creature can block immediately. Against an active Tinkerer, enable with Vision Charm and save Stifle for the upkeep activation.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Remove Tinkerer before it untaps. Goblin Warchief grants haste, so you may lose that window. Respect free Mogg Salvage even when they tap out.",
         "source": "ai"
       }
     ],
@@ -245,7 +300,18 @@
     },
     "notes": [
       {
-        "text": "Counter Sylvan Library if you can spare the cards. Gush in response to Armageddon to save two Islands.",
+        "category": "Plan",
+        "text": "Judge their clock before committing. If they start slowly, build protection against Swords to Plowshares. Keep Gush ready to rescue two Islands in response to Armageddon.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Counter Sylvan Library if possible, but avoid paying three cards with Foil just to stop it.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Prioritize Aura of Silence with Annul. Some opponents cut their land destruction and bring Hidden Gibbons. Counter it before your next instant turns it into a 4/4.",
         "source": "primer"
       }
     ],
@@ -289,8 +355,19 @@
     },
     "notes": [
       {
-        "text": "Check what Mage named before spending removal. Flare takes two upkeeps to kill it. Trap tapped dual-colour lands with B2B.",
+        "category": "Plan",
+        "text": "Follow the Naya plan, but watch for Meddling Mage naming your threat or the only enabler you hold. Check what it actually stops before spending removal.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Keep protection for Swords to Plowshares. Gush can preserve two Islands when they cast Armageddon.",
         "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Use Back to Basics once their multicolour lands are tapped. Essence Flare takes two of their upkeeps to kill Mage, so plan ahead.",
+        "source": "primer"
       }
     ],
     "watchOutFor": [
@@ -329,7 +406,18 @@
     },
     "notes": [
       {
-        "text": "Annul Sphere first. Flare Glowrider before committing. Budget an extra mana for each free spell while taxed.",
+        "category": "Plan",
+        "text": "Fight for mana first. Counter Sphere of Resistance even if it costs protection. It taxes both combo pieces and every spell you cast for its alternative cost.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Hold Stifle for a dangerous Oath of Druids trigger. Respect Swords to Plowshares when choosing your window.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "They may replace Oath with Call of the Herd. Play patiently, Annul their taxes and use Essence Flare on Glowrider before your combo turn.",
         "source": "primer"
       }
     ],
@@ -375,7 +463,18 @@
     },
     "notes": [
       {
-        "text": "Play faster than against GW. Keep Daze for Sphere and a spare Stifle for their Oath trigger.",
+        "category": "Plan",
+        "text": "Commit earlier than against white builds. They have fewer ways to remove a resolved 12/12, so take the opening before land destruction cuts you off blue mana.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Stop Sphere of Resistance. Keep Daze for an early tap-out and a spare Stifle for Oath of Druids.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Protect against Naturalize and red blasts. Annul Hidden Gibbons before casting more instants if you can.",
         "source": "primer"
       }
     ],
@@ -418,7 +517,18 @@
     },
     "notes": [
       {
-        "text": "Keep a functional seven. Portent them when they are empty-handed. Remove Specter before it empties your hand.",
+        "category": "Plan",
+        "text": "Keep a functional seven. Avoid exposing multiple copies of your threat to Cabal Therapy. Use Gush to rebuild after discard.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Deal with Hypnotic Specter before it connects repeatedly. When ahead against an empty hand, use Portent on them to control their next draws.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "They often exchange pressure for removal. Take the extra time to rebuild. Vision Charm can phase your creature out before Diabolic Edict resolves.",
         "source": "primer"
       }
     ],
@@ -462,8 +572,19 @@
     },
     "notes": [
       {
-        "text": "Counter Rotlung before trading creatures. Stifle Dark Supplicant after the three Clerics are sacrificed.",
-        "source": "ai"
+        "category": "Plan",
+        "text": "Keep enough cards to weather discard. Unlike Moneyball, this deck usually has little removal, so take an early opportunity to land your 12/12.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Counter Rotlung Reanimator before they start sacrificing creatures. Stifle Dark Supplicant after they pay the three-creature cost to deny them Scion of Darkness.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Keep all four threats. Use Essence Flare to disrupt their creature engines. Their basic Swamps make Back to Basics poor here.",
+        "source": "primer"
       }
     ],
     "watchOutFor": [
@@ -499,7 +620,18 @@
     },
     "notes": [
       {
-        "text": "Annul The Rack. With its trigger pending, Gush back two Islands and draw two to reduce damage.",
+        "category": "Plan",
+        "text": "Keep three cards in hand when possible. The Rack checks on resolution, so respond to its trigger with Gush or flash back Flash of Insight.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Avoid pitching cards to Foil unnecessarily. Copying their discard spell back can leave both players empty, which favours The Rack.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Annul The Rack and Bottomless Pit. Back to Basics limits Mishra's Factory damage while you rebuild.",
         "source": "primer"
       }
     ],
@@ -537,7 +669,18 @@
     },
     "notes": [
       {
-        "text": "Leave their graveyard alone until lethal. Counter Opalescence or a Replenish that brings it back. Flare Mage early.",
+        "category": "Plan",
+        "text": "Counter Opalescence and any Replenish that can bring it back. Before their combo reaches the graveyard, avoid milling pieces they still need.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Once the key pieces are already there, start milling. Keep a counter for Replenish or an Abeyance that would clear the way.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Win through Brain Freeze. Annul Defense Grid. Counter Meddling Mage or use Essence Flare. Powder Keg at zero can catch a face-down Exalted Angel when they cannot flip it.",
         "source": "primer"
       }
     ],
@@ -580,7 +723,18 @@
     },
     "notes": [
       {
-        "text": "Make land drops. Counter Standstill. Stifle a large Decree's Soldier trigger. Freeze after the fight.",
+        "category": "Plan",
+        "text": "You are the aggressor in game one. Build two or three layers of protection and commit before they can cast several answers in one turn.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Counter Standstill. Against a large cycled Decree of Justice, Stifle the Soldier trigger rather than the card draw.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Back to Basics ties up their creature lands. Use Essence Flare against Meddling Mage and count their counters toward a Brain Freeze finish.",
         "source": "primer"
       }
     ],
@@ -625,7 +779,18 @@
     },
     "notes": [
       {
-        "text": "Keep Stifle for the Soldier trigger from cycling Decree. Save Flare for Mage and build a lethal Freeze turn.",
+        "category": "Plan",
+        "text": "Use the Landstill timing plan. Present a protected 12/12 while their mana limits how many answers they can cast in one turn.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Save Stifle for the Soldier trigger from cycling Decree of Justice. Their sweepers make committing extra creatures risky.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Keep more threats than against Landstill. Their stable mana makes Back to Basics weak. Answer Meddling Mage with Essence Flare and look for a Brain Freeze finish.",
         "source": "primer"
       }
     ],
@@ -662,7 +827,18 @@
     },
     "notes": [
       {
-        "text": "Avoid partial mill. Every two cards can pump Tog. Chain it after they spend resources, before combat damage.",
+        "category": "Plan",
+        "text": "Take an early protected attack if available. Otherwise counter Psychatog and let their draw spells shrink their library for you.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Avoid partial mill. Extra graveyard cards can turn a small attack lethal. Use Chain of Vapor after they spend cards pumping, before damage.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Brain Freeze becomes your main win. Use the 12/12 to draw counters. Keep Vision Charm ready for Diabolic Edict or theft.",
         "source": "primer"
       }
     ],
@@ -705,8 +881,19 @@
     },
     "notes": [
       {
-        "text": "Annul Black Vise. Stifle Forsaken City's untap trigger if it cuts off upkeep mana. Save Stifle for Blessing if needed.",
+        "category": "Plan",
+        "text": "Stop Black Vise first. Before fighting over Stasis, check whether you can still operate using land drops and spells that return Islands.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "If Forsaken City is their only upkeep mana, Stifle its untap trigger. Track how many spells both players have cast.",
         "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Expect a mill race. Keep Stifle for their storm trigger or Gaea's Blessing. Watch for Mana Short before they attempt their finish.",
+        "source": "primer"
       }
     ],
     "watchOutFor": [
@@ -750,8 +937,19 @@
     },
     "notes": [
       {
-        "text": "Race while they tutor. Annul Survival. Flare Hermit Druid before it untaps or Stifle the activation.",
-        "source": "ai"
+        "category": "Plan",
+        "text": "Race while they search for Survival of the Fittest or Hermit Druid. Interrupt their engine before they can set up Volrath's Shapeshifter.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Annul Survival. Hold Stifle for the Druid activation if it can untap. Essence Flare still lets them activate in response to its upkeep trigger.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Remove Xantid Swarm before combat or Stifle its attack trigger. Otherwise they can combo after combat without facing your counters.",
+        "source": "primer"
       }
     ],
     "watchOutFor": [
@@ -798,7 +996,18 @@
     },
     "notes": [
       {
-        "text": "Chain resets a large Dryad. Hold Freeze for lethal against Tog. If you see no Mage, reconsider the Flares.",
+        "category": "Plan",
+        "text": "Race with a protected 12/12 in game one. Meddling Mage can shut that route down, so check what it names before committing.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Chain of Vapor resets a large Quirion Dryad. Avoid partial mill while Psychatog can turn those cards into damage.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Lean on Brain Freeze and use Back to Basics to restrict their colours. Keep Stifle for Gaea's Blessing. Reconsider Essence Flare if they show no Mage.",
         "source": "primer"
       }
     ],
@@ -834,7 +1043,18 @@
     },
     "notes": [
       {
-        "text": "Let their removal sit dead. Build a lethal Freeze turn. If Duress would take your only Freeze, cast it in response.",
+        "category": "Plan",
+        "text": "In game one, build enough protection to beat multiple removal spells or aim for a mill finish. Preserve cards against discard.",
+        "source": "primer"
+      },
+      {
+        "category": "Key play",
+        "text": "Save Stifle for the Soldier trigger from Decree of Justice. They cast few spells, so expect to build most of the storm count yourself.",
+        "source": "primer"
+      },
+      {
+        "category": "Post-board",
+        "text": "Remove all four 12/12s. Hold priority and aim multiple counters at one opposing spell to build storm before Brain Freeze. If Duress would take your only Freeze, consider casting it in response.",
         "source": "primer"
       }
     ],
@@ -868,7 +1088,18 @@
     },
     "notes": [
       {
-        "text": "Bounce a Wurm token permanently. Against UG, leave mana to pay for Circular Logic or wait for a tap-out.",
+        "category": "Plan",
+        "text": "Race their discounted creatures. Wild Mongrel can turn a discarded card into another attacker even when their board looks small.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Against blue, check their graveyard before trying to pay for Circular Logic. Against white, hold Vision Charm for Swords to Plowshares.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Keep a spare answer for Naturalize or Disenchant. Chain of Vapor removes a Wurm token permanently, but a bounced Arrogant Wurm can return.",
         "source": "ai"
       }
     ],
@@ -910,7 +1141,18 @@
     },
     "notes": [
       {
-        "text": "Annul Survival or Zombie Infestation. Bounce a Zombie token before blocks to push through trample damage.",
+        "category": "Plan",
+        "text": "Get your threat down before recurring Squee, Goblin Nabob gives them a steady supply of discard fuel for Zombie Infestation.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Prioritize Survival of the Fittest when they need a specific answer. If their hand is already full of recurring cards, stop Zombie Infestation instead.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Respect Smother and Nantuko Vigilante. Save Stifle for the morph trigger or phase your 12/12 out with Vision Charm.",
         "source": "ai"
       }
     ],
@@ -951,7 +1193,18 @@
     },
     "notes": [
       {
-        "text": "Counter Tinker itself. Annul cannot hit a tutored artifact. Once Fling is cast the creature is already gone.",
+        "category": "Plan",
+        "text": "Race their fast mana while keeping a counter for Tinker or Fling. Watch for a sudden kill even if they have no creatures yet.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Annul can stop an artifact spell, but Tinker puts Phyrexian Devourer directly onto the battlefield. Once Fling is cast, the creature has already been sacrificed.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Annul Defense Grid before it taxes your counters. Leave protection for red blasts when fighting over their combo.",
         "source": "ai"
       }
     ],
@@ -990,7 +1243,18 @@
     },
     "notes": [
       {
-        "text": "Annul Deed on the stack. If it resolves, Stifle the activation after they sacrifice it. Watch for Edict.",
+        "category": "Plan",
+        "text": "Keep a hand that can recover from Duress and Cabal Therapy. Try to land your 12/12 before they have mana for multiple answers.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Annul Pernicious Deed. If it resolves, let them sacrifice it and Stifle the activation. Vision Charm can also save the 12/12.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Expect Naturalize and Diabolic Edict. Against Edict, phase out your creature before the spell resolves. Back to Basics can strand tapped creature lands.",
         "source": "ai"
       }
     ],
@@ -1027,7 +1291,18 @@
     },
     "notes": [
       {
-        "text": "Keep seven when possible. Flare Specter early. Hold Charm for Swords and keep an Island in reserve for land denial.",
+        "category": "Plan",
+        "text": "Keep seven when practical. Protect your hand from an early Hypnotic Specter and make land drops so Vindicate cannot cut you off blue mana.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Hold Vision Charm for Swords to Plowshares. If they use discard first, decide whether your remaining cards can beat a second removal spell.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Use Essence Flare on Specter before it gets repeated hits. Watch for Diabolic Edict even when they have no white mana available.",
         "source": "ai"
       }
     ],
