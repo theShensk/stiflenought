@@ -27,7 +27,7 @@ Special thanks to **Mario Longobardi**, creator of the original [Mono-Blue Dread
 
 - [Scryfall](https://scryfall.com/) supplied card images, printing metadata and links to individual cards through its [bulk data](https://scryfall.com/docs/api/bulk-data).
 - [MTGJSON](https://mtgjson.com/) supplied mana costs, card types, Oracle text and power/toughness through its AtomicCards dataset. Card data reflects the version bundled with this release.
-- Additional decklists and sideboard examples came from [Premodern](https://premodernmagic.com/decks), [MTG Decks](https://mtgdecks.net/Premodern/the-rock-decklist-by-alex-zhang-2916197), [Gatherling](https://www.gatherling.com/deck.php?id=140641&mode=view), [Archidekt](https://archidekt.com/decks/22615456/zims) and TappedOut’s [UG Madness](https://tappedout.net/mtg-decks/11-05-26-ztB-ug-madness/) and [Mono-Black Clerics](https://tappedout.net/mtg-decks/20-03-26-mono-black-clerics/) lists.
-- Additional gameplay and decklist references include Fluorescent Fungus’s [Stiflenought vs. Pit Rack](https://www.youtube.com/watch?v=UASlkjPVHu0), [Elves vs. Tinker Fling](https://www.youtube.com/watch?v=6la9CVZqH78), [Zombie Infestation Survival vs. Big Red](https://www.youtube.com/watch?v=tNSY6vhNEX0) and [WG Madness vs. LLL](https://www.youtube.com/watch?v=DJL0uFvmKdI), plus [Premodern MTGO’s The Rock](https://www.youtube.com/watch?v=6la9CVZqH78).
+- Additional decklists and sideboard examples came from [Premodern](https://premodernmagic.com/decks)
+- Additional gameplay and decklist references include Fluorescent Fungus’s [Stiflenought vs. Pit Rack](https://www.youtube.com/watch?v=UASlkjPVHu0)
 
 This is an unofficial fan project. Magic: The Gathering, card images and rules text are © Wizards of the Coast LLC. Artwork is credited to the artists named on the cards. This project is not affiliated with or endorsed by Wizards of the Coast.
