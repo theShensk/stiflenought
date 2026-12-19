@@ -37,7 +37,14 @@ async function start() {
   );
   const index = makeSearchIndex(matchups, aliases);
   const preview = setupPreview(cards, aliases);
+  const storageKey = "stiflenought.lastMatchup";
   let current = "sligh";
+  try {
+    const saved = localStorage.getItem(storageKey);
+    if (saved && Object.hasOwn(matchups, saved)) current = saved;
+  } catch {
+    // Storage can be unavailable in private browsing.
+  }
   function choose(id) {
     current = id;
     query.value = "";
@@ -68,6 +75,14 @@ async function start() {
       return;
     }
     const matchup = matchups[current];
+    // A single search result is also a selection on mobile.
+    if (!query.value || results.length === 1) {
+      try {
+        localStorage.setItem(storageKey, current);
+      } catch {
+        // Keep the guide usable if persistence is blocked.
+      }
+    }
     renderSideboard(panel, current, matchup, preview);
     const rating = matchup.favourability ?? "Unrated";
     const verdict = document.createElement("div");

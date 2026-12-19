@@ -52,7 +52,10 @@ export function renderSideboard(panel, id, matchup, preview) {
   find(".mirror").hidden = id !== "stiflenought-mirror";
   for (const note of matchup.notes) {
     const paragraph = document.createElement("div");
-    paragraph.append(note.source === "ai" ? "* " : "", linkify(note.text));
+    const label = document.createElement("strong");
+    label.textContent = (note.source === "ai" ? "* " : "") + (note.category ?? "Plan");
+    paragraph.style.marginTop = "0.65rem";
+    paragraph.append(label, " · ", linkify(note.text));
     find(".plan").append(paragraph);
   }
   if (matchup.threatSource === "ai") find(".threats h3").append(" *");
