@@ -71,6 +71,7 @@ async function start() {
       list.append(button);
     }
     if (!current) {
+      preview.preload(panel);
       panel.textContent = "No matches. Try a shorter card name.";
       return;
     }
@@ -84,6 +85,7 @@ async function start() {
       }
     }
     renderSideboard(panel, current, matchup, preview);
+    preview.preload(panel);
     const rating = matchup.favourability ?? "Unrated";
     const verdict = document.createElement("div");
     const badge = document.createElement("strong");
