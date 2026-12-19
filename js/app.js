@@ -7,6 +7,25 @@ const query = document.querySelector("#q");
 const picker = document.querySelector("#pick");
 const list = document.querySelector("#list");
 
+// Ratings are from the Dreadnought player's perspective.
+function ratingIcon(rating) {
+  switch (rating) {
+    case "Favourable":
+    case "Slightly favourable":
+      return "🟢";
+    case "Even":
+    case "Fairly even":
+    case "Even to slightly favourable":
+    case "Depends on build":
+      return "🟡";
+    case "Unfavourable":
+    case "Slightly unfavourable":
+      return "🔴";
+    default:
+      return "⚪";
+  }
+}
+
 async function loadData(name) {
   const response = await fetch("./data/" + name + ".json");
   if (!response.ok) throw new Error("Could not load " + name);
@@ -31,11 +50,15 @@ async function start() {
     picker.replaceChildren();
     list.replaceChildren();
     for (const { id, name } of results) {
-      picker.add(new Option(name, id, false, id === current));
+      const rating = matchups[id].favourability ?? "Unrated";
+      const label = ratingIcon(rating) + " " + name;
+      picker.add(new Option(label, id, false, id === current));
       const button = document.createElement("button");
       const arrow = document.createElement("span");
       arrow.textContent = "›";
-      button.append(name, arrow);
+      button.title = rating;
+      button.ariaLabel = name + ", " + rating;
+      button.append(label, arrow);
       button.classList.toggle("active", id === current);
       button.onclick = () => choose(id);
       list.append(button);
@@ -44,7 +67,15 @@ async function start() {
       panel.textContent = "No matches. Try a shorter card name.";
       return;
     }
-    renderSideboard(panel, current, matchups[current], preview);
+    const matchup = matchups[current];
+    renderSideboard(panel, current, matchup, preview);
+    const rating = matchup.favourability ?? "Unrated";
+    const verdict = document.createElement("div");
+    const badge = document.createElement("strong");
+    badge.textContent = ratingIcon(rating) + " " + rating;
+    verdict.append(badge);
+    if (matchup.ratingNote) verdict.append(" · " + matchup.ratingNote);
+    panel.querySelector("h1").after(verdict);
   }
   query.oninput = render;
   picker.onchange = () => choose(picker.value);
