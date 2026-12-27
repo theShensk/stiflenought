@@ -58,13 +58,14 @@ async function start() {
     list.replaceChildren();
     for (const { id, name } of results) {
       const rating = matchups[id].favourability ?? "Unrated";
-      const label = ratingIcon(rating) + " " + name;
+      const suffix = matchups[id].experimental ? " · Experimental" : "";
+      const label = ratingIcon(rating) + " " + name + suffix;
       picker.add(new Option(label, id, false, id === current));
       const button = document.createElement("button");
       const arrow = document.createElement("span");
       arrow.textContent = "›";
       button.title = rating;
-      button.ariaLabel = name + ", " + rating;
+      button.ariaLabel = name + ", " + rating + suffix;
       button.append(label, arrow);
       button.classList.toggle("active", id === current);
       button.onclick = () => choose(id);
@@ -91,6 +92,20 @@ async function start() {
     const badge = document.createElement("strong");
     badge.textContent = ratingIcon(rating) + " " + rating;
     verdict.append(badge);
+    if (matchup.experimental) {
+      const notice = document.createElement("p");
+      const tag = document.createElement("strong");
+      tag.textContent = "Experimental *";
+      tag.style.color = "#ffcf78";
+      const source = document.createElement("a");
+      source.href = "https://medium.com/@diliz13/stiflenought-sideboard-guide-by-diliz-2026-spanish-nationals-b30fa9e228c4";
+      source.textContent = "Diliz’s 2026 guide ↗";
+      source.target = "_blank";
+      source.rel = "noopener";
+      notice.append(tag, " · AI-generated swaps and notes for Mario’s 75, inspired by ",
+        source, ". These plans haven’t been playtested.");
+      verdict.append(notice);
+    }
     if (matchup.ratingNote) verdict.append(" · " + matchup.ratingNote);
     panel.querySelector("h1").after(verdict);
   }

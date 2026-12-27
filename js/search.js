@@ -7,6 +7,7 @@ export function makeSearchIndex(matchups, aliases) {
     .map(([id, m]) => {
       const terms = [
         m.name,
+        m.experimental ? "Experimental Diliz" : "",
         ...m.aliases,
         m.archetype,
         m.strategy,
