@@ -990,5 +990,189 @@
     "setCode": "ody",
     "image": "assets/cards/zombie-infestation.jpg",
     "scryfall": "https://scryfall.com/card/ody/170/zombie-infestation"
+  },
+  "Animate Dead": {
+    "manaCost": "{1}{B}",
+    "type": "Enchantment — Aura",
+    "oracleText": "Enchant creature card in a graveyard\nWhen this Aura enters, if it's on the battlefield, it loses \"enchant creature card in a graveyard\" and gains \"enchant creature put onto the battlefield with this Aura.\" Return enchanted creature card to the battlefield under your control and attach this Aura to it. When this Aura leaves the battlefield, that creature's controller sacrifices it.\nEnchanted creature gets -1/-0.",
+    "setCode": "lea",
+    "image": "assets/cards/animate-dead.jpg",
+    "scryfall": "https://scryfall.com/card/lea/92/animate-dead"
+  },
+  "Reanimate": {
+    "manaCost": "{B}",
+    "type": "Sorcery",
+    "oracleText": "Put target creature card from a graveyard onto the battlefield under your control. You lose life equal to that card's mana value.",
+    "setCode": "tmp",
+    "image": "assets/cards/reanimate.jpg",
+    "scryfall": "https://scryfall.com/card/tmp/151/reanimate"
+  },
+  "Aluren": {
+    "manaCost": "{2}{G}{G}",
+    "type": "Enchantment",
+    "oracleText": "Any player may cast creature spells with mana value 3 or less without paying their mana costs and as though they had flash.",
+    "setCode": "tmp",
+    "image": "assets/cards/aluren.jpg",
+    "scryfall": "https://scryfall.com/card/tmp/213/aluren"
+  },
+  "Cavern Harpy": {
+    "manaCost": "{U}{B}",
+    "type": "Creature — Harpy Beast",
+    "oracleText": "Flying\nWhen this creature enters, return a blue or black creature you control to its owner's hand.\nPay 1 life: Return this creature to its owner's hand.",
+    "setCode": "pls",
+    "image": "assets/cards/cavern-harpy.jpg",
+    "scryfall": "https://scryfall.com/card/pls/97/cavern-harpy",
+    "power": "2",
+    "toughness": "1"
+  },
+  "Exhume": {
+    "manaCost": "{1}{B}",
+    "type": "Sorcery",
+    "oracleText": "Each player puts a creature card from their graveyard onto the battlefield.",
+    "setCode": "usg",
+    "image": "assets/cards/exhume.jpg",
+    "scryfall": "https://scryfall.com/card/usg/134/exhume"
+  },
+  "Phyrexian Negator": {
+    "manaCost": "{2}{B}",
+    "type": "Creature — Phyrexian Horror",
+    "oracleText": "Trample\nWhenever this creature is dealt damage, sacrifice that many permanents.",
+    "setCode": "uds",
+    "image": "assets/cards/phyrexian-negator.jpg",
+    "scryfall": "https://scryfall.com/card/uds/65/phyrexian-negator",
+    "power": "5",
+    "toughness": "5"
+  },
+  "Mother of Runes": {
+    "manaCost": "{W}",
+    "type": "Creature — Human Cleric",
+    "oracleText": "{T}: Target creature you control gains protection from the color of your choice until end of turn.",
+    "setCode": "ulg",
+    "image": "assets/cards/mother-of-runes.jpg",
+    "scryfall": "https://scryfall.com/card/ulg/14/mother-of-runes",
+    "power": "1",
+    "toughness": "1"
+  },
+  "Goblin Welder": {
+    "manaCost": "{R}",
+    "type": "Creature — Goblin Artificer",
+    "oracleText": "{T}: Choose target artifact a player controls and target artifact card in that player's graveyard. If both targets are still legal as this ability resolves, that player simultaneously sacrifices the artifact and returns the artifact card to the battlefield.",
+    "setCode": "ulg",
+    "image": "assets/cards/goblin-welder.jpg",
+    "scryfall": "https://scryfall.com/card/ulg/80/goblin-welder",
+    "power": "1",
+    "toughness": "1"
+  },
+  "Raven Familiar": {
+    "manaCost": "{2}{U}",
+    "type": "Creature — Bird",
+    "oracleText": "Flying\nEcho {2}{U} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)\nWhen this creature enters, look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.",
+    "setCode": "ulg",
+    "image": "assets/cards/raven-familiar.jpg",
+    "scryfall": "https://scryfall.com/card/ulg/39/raven-familiar",
+    "power": "1",
+    "toughness": "2"
+  },
+  "Savannah Lions": {
+    "manaCost": "{W}",
+    "type": "Creature — Cat",
+    "oracleText": "",
+    "setCode": "lea",
+    "image": "assets/cards/savannah-lions.jpg",
+    "scryfall": "https://scryfall.com/card/lea/38/savannah-lions",
+    "power": "2",
+    "toughness": "1"
+  },
+  "Lightning Rift": {
+    "manaCost": "{1}{R}",
+    "type": "Enchantment",
+    "oracleText": "Whenever a player cycles a card, you may pay {1}. If you do, this enchantment deals 2 damage to any target.",
+    "setCode": "ons",
+    "image": "assets/cards/lightning-rift.jpg",
+    "scryfall": "https://scryfall.com/card/ons/217/lightning-rift"
+  },
+  "Astral Slide": {
+    "manaCost": "{2}{W}",
+    "type": "Enchantment",
+    "oracleText": "Whenever a player cycles a card, you may exile target creature. If you do, return that card to the battlefield under its owner's control at the beginning of the next end step.",
+    "setCode": "ons",
+    "image": "assets/cards/astral-slide.jpg",
+    "scryfall": "https://scryfall.com/card/ons/4/astral-slide"
+  },
+  "Smokestack": {
+    "manaCost": "{4}",
+    "type": "Artifact",
+    "oracleText": "At the beginning of your upkeep, you may put a soot counter on this artifact.\nAt the beginning of each player's upkeep, that player sacrifices a permanent of their choice for each soot counter on this artifact.",
+    "setCode": "usg",
+    "image": "assets/cards/smokestack.jpg",
+    "scryfall": "https://scryfall.com/card/usg/309/smokestack"
+  },
+  "Cloud of Faeries": {
+    "manaCost": "{1}{U}",
+    "type": "Creature — Faerie",
+    "oracleText": "Flying\nWhen this creature enters, untap up to two lands.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+    "setCode": "ulg",
+    "image": "assets/cards/cloud-of-faeries.jpg",
+    "scryfall": "https://scryfall.com/card/ulg/29/cloud-of-faeries",
+    "power": "1",
+    "toughness": "1"
+  },
+  "Contamination": {
+    "manaCost": "{2}{B}",
+    "type": "Enchantment",
+    "oracleText": "At the beginning of your upkeep, sacrifice this enchantment unless you sacrifice a creature.\nIf a land is tapped for mana, it produces {B} instead of any other type and amount.",
+    "setCode": "usg",
+    "image": "assets/cards/contamination.jpg",
+    "scryfall": "https://scryfall.com/card/usg/123/contamination"
+  },
+  "Snap": {
+    "manaCost": "{1}{U}",
+    "type": "Instant",
+    "oracleText": "Return target creature to its owner's hand. Untap up to two lands.",
+    "setCode": "ulg",
+    "image": "assets/cards/snap.jpg",
+    "scryfall": "https://scryfall.com/card/ulg/43/snap"
+  },
+  "Tendrils of Agony": {
+    "manaCost": "{2}{B}{B}",
+    "type": "Sorcery",
+    "oracleText": "Target player loses 2 life and you gain 2 life.\nStorm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.)",
+    "setCode": "scg",
+    "image": "assets/cards/tendrils-of-agony.jpg",
+    "scryfall": "https://scryfall.com/card/scg/75/tendrils-of-agony"
+  },
+  "Soltari Priest": {
+    "manaCost": "{W}{W}",
+    "type": "Creature — Soltari Cleric",
+    "oracleText": "Protection from red\nShadow (This creature can block or be blocked by only creatures with shadow.)",
+    "setCode": "tmp",
+    "image": "assets/cards/soltari-priest.jpg",
+    "scryfall": "https://scryfall.com/card/tmp/46/soltari-priest",
+    "power": "2",
+    "toughness": "1"
+  },
+  "Buried Alive": {
+    "manaCost": "{2}{B}",
+    "type": "Sorcery",
+    "oracleText": "Search your library for up to three creature cards, put them into your graveyard, then shuffle.",
+    "setCode": "wth",
+    "image": "assets/cards/buried-alive.jpg",
+    "scryfall": "https://scryfall.com/card/wth/63/buried-alive"
+  },
+  "Lightning Bolt": {
+    "manaCost": "{R}",
+    "type": "Instant",
+    "oracleText": "Lightning Bolt deals 3 damage to any target.",
+    "setCode": "lea",
+    "image": "assets/cards/lightning-bolt.jpg",
+    "scryfall": "https://scryfall.com/card/lea/161/lightning-bolt"
+  },
+  "Winter Orb": {
+    "manaCost": "{2}",
+    "type": "Artifact",
+    "oracleText": "As long as this artifact is untapped, players can't untap more than one land during their untap steps.",
+    "setCode": "lea",
+    "image": "assets/cards/winter-orb.jpg",
+    "scryfall": "https://scryfall.com/card/lea/275/winter-orb"
   }
 }

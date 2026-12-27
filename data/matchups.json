@@ -1318,5 +1318,588 @@
       }
     ],
     "threatSource": "ai"
+  },
+  "reanimator": {
+    "name": "Reanimator",
+    "experimental": true,
+    "aliases": [
+      "Reanimation",
+      "Reanimate",
+      "Exhume"
+    ],
+    "archetype": "Graveyard combo",
+    "strategy": "Buried Alive loads the graveyard. Reanimate or Exhume puts a huge creature into play for very little mana.",
+    "sideboard": {
+      "in": {
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Brain Freeze": 1
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Keep an early counter and a clock. Let them spend mana filling the graveyard if you can stop the spell that brings a creature back. Avoid milling them with Vision Charm.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "After Reanimate resolves they have already lost life. Bounce a targetable threat with Chain of Vapor before you deploy your own creature, so a copied Chain cannot undo your combo.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Against multiple copies of Animate Dead, add two Annul for two Flash of Insight. Annul misses both Reanimate and Exhume. Save protection for Diabolic Edict if you can afford to wait.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Duress"
+      },
+      {
+        "card": "Cabal Therapy"
+      },
+      {
+        "card": "Diabolic Edict"
+      }
+    ]
+  },
+  "aluren": {
+    "name": "Aluren",
+    "experimental": true,
+    "aliases": [
+      "Harpy",
+      "Cavern Harpy"
+    ],
+    "archetype": "Creature combo",
+    "strategy": "Aluren lets them cast Raven Familiar and Cavern Harpy for free, repeatedly returning creatures to dig for a win.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Essence Flare": 3,
+        "Brain Freeze": 1
+      },
+      "out": {
+        "Daze": 2,
+        "Flash of Insight": 2,
+        "Opt": 2,
+        "Chain of Vapor": 1
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Leave a blue mana open as they approach four mana. Counter Aluren itself. Once it resolves they can cast creatures in response to your attempts to break up the loop.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "If they cast several creatures in one turn, count every spell for Brain Freeze. Mill only when you can finish them or force a draw from an empty library.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Use Essence Flare on small mana creatures before the combo turn. Its first counter comes on their upkeep. Stop Xantid Swarm before it attacks or use Stifle on its attack trigger.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Xantid Swarm"
+      },
+      {
+        "card": "Cabal Therapy"
+      },
+      {
+        "card": "Naturalize"
+      }
+    ]
+  },
+  "zoo": {
+    "name": "Zoo",
+    "experimental": true,
+    "aliases": [
+      "RG Zoo",
+      "Naya Zoo",
+      "Domain Zoo"
+    ],
+    "archetype": "Multicolour aggro",
+    "strategy": "Efficient attackers like Savannah Lions push through early damage. Lightning Bolt and other burn finish the race.",
+    "sideboard": {
+      "in": {
+        "Blue Elemental Blast": 2,
+        "Hydroblast": 2,
+        "Essence Flare": 2
+      },
+      "out": {
+        "Flash of Insight": 2,
+        "Brain Freeze": 1,
+        "Thwart": 1,
+        "Opt": 2
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Prioritize a fast 12/12. Count their next attack plus burn before tapping out. If blocking buys an extra turn, keep Dreadnought back until you can protect the lethal swing.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Use a blast on a red attacker early if it will deal more damage than a burn spell. Essence Flare is safest on a tapped one-toughness creature before their upkeep.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Keep Vision Charm ready for white removal or Naturalize. Against mostly green and white creatures with little burn, leave two blasts out and keep both Opt.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Swords to Plowshares"
+      },
+      {
+        "card": "Naturalize"
+      },
+      {
+        "card": "Pyroblast"
+      },
+      {
+        "card": "Red Elemental Blast"
+      }
+    ]
+  },
+  "white-weenie": {
+    "name": "White Weenie",
+    "experimental": true,
+    "aliases": [
+      "WW",
+      "White aggro"
+    ],
+    "archetype": "White aggro",
+    "strategy": "Mother of Runes protects a fast clock of cheap attackers. Soltari Priest can slip past your 12/12.",
+    "sideboard": {
+      "in": {
+        "Essence Flare": 3,
+        "Annul": 2
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Opt": 2,
+        "Daze": 2
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Keep mana for Swords to Plowshares. Use Powder Keg at one before deploying your Dreadnought if it clears several creatures. At one counter, Keg destroys your Dreadnought too.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Put Essence Flare on Mother of Runes while she is summoning sick. An untapped Mother can give protection from blue in response or remove the Aura later.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "The two Annul assume Parallax Wave or Seal of Cleansing. If you see neither, keep two Opt instead. Stifle can stop one Wave activation, so check how many counters remain.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Disenchant"
+      },
+      {
+        "card": "Seal of Cleansing"
+      },
+      {
+        "card": "Parallax Wave"
+      },
+      {
+        "card": "Swords to Plowshares"
+      }
+    ]
+  },
+  "mono-red-ponza": {
+    "name": "Mono-Red Ponza",
+    "experimental": true,
+    "aliases": [
+      "Red Ponza",
+      "Mono Red Ponza",
+      "Land destruction"
+    ],
+    "archetype": "Red land destruction",
+    "strategy": "Stone Rain and Rishadan Port keep you short on mana while red creatures attack.",
+    "sideboard": {
+      "in": {
+        "Blue Elemental Blast": 2,
+        "Hydroblast": 2,
+        "Essence Flare": 1
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Flash of Insight": 2,
+        "Thwart": 1,
+        "Opt": 1
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Keep two Islands and cheap interaction. Protect the second land when losing it would stop you from casting both halves of the combo in one turn.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "If Stone Rain targets an Island, return that Island to pay for Daze. Even if they pay the extra mana, their land destruction spell has lost its target.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Save a blast for red artifact removal when possible. Bring the single Essence Flare for small creatures such as Grim Lavamancer. Keep Opt instead against a creature-light list.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Overload"
+      },
+      {
+        "card": "Mogg Salvage"
+      },
+      {
+        "card": "Pyroblast"
+      },
+      {
+        "card": "Red Elemental Blast"
+      }
+    ]
+  },
+  "suicide-black": {
+    "name": "Suicide Black",
+    "experimental": true,
+    "aliases": [
+      "Broccoli",
+      "Brocoli",
+      "Suicide",
+      "Sui Black"
+    ],
+    "archetype": "Black aggro",
+    "strategy": "Dark Ritual accelerates Hypnotic Specter or Phyrexian Negator. Discard clears a path for a fast race.",
+    "sideboard": {
+      "in": {
+        "Essence Flare": 3
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Flash of Insight": 2
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Keep a functional hand after one discard spell. A turn-one Specter on the play can take another card before you rebuild, so consider spending Foil on it.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Essence Flare takes two upkeeps to kill a fresh Specter and increases its power immediately. Use it first on one-toughness attackers. A 12/12 blocking Negator can force a huge sacrifice.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Keep Counterspell for Diabolic Edict. Vision Charm can phase out your only creature in response to the sacrifice spell. Watch for Duress before committing both combo pieces.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Diabolic Edict"
+      },
+      {
+        "card": "Duress"
+      },
+      {
+        "card": "Cabal Therapy"
+      }
+    ]
+  },
+  "welder-stax": {
+    "name": "Welder / Stax",
+    "experimental": true,
+    "aliases": [
+      "Welder",
+      "Stax",
+      "Workshop",
+      "Artifact prison"
+    ],
+    "archetype": "Artifact prison",
+    "strategy": "Goblin Welder swaps artifacts with graveyard cards. Sphere of Resistance taxes spells while Smokestack eats permanents.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Essence Flare": 3,
+        "Hydroblast": 2
+      },
+      "out": {
+        "Daze": 2,
+        "Flash of Insight": 2,
+        "Brain Freeze": 1,
+        "Opt": 2,
+        "Thwart": 1
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Stop an early tax effect if it would lock you out of your next turn. Save a Hydroblast for Welder. Annul can counter artifacts on the stack but cannot stop Welder returning one.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Stifle the Welder activation or your Smokestack sacrifice trigger. With a sacrifice trigger pending, bouncing Smokestack alone will not remove that trigger.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Get Essence Flare onto a fresh Welder before its first untap. If you see no red creatures or blasts, keep two Opt instead of the Hydroblasts. Watch for Winter Orb when tapping low.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Red Elemental Blast"
+      },
+      {
+        "card": "Pyroblast"
+      },
+      {
+        "card": "Defense Grid"
+      },
+      {
+        "card": "Winter Orb"
+      }
+    ]
+  },
+  "storm": {
+    "name": "Storm",
+    "experimental": true,
+    "aliases": [
+      "Brain Freeze combo",
+      "Tendrils",
+      "Cloud of Faeries",
+      "Snap combo"
+    ],
+    "archetype": "Spell combo",
+    "strategy": "Cloud of Faeries and Snap untap lands to build storm. The payoff may be Brain Freeze or Tendrils of Agony.",
+    "sideboard": {
+      "in": {
+        "Brain Freeze": 1
+      },
+      "out": {
+        "Powder Keg": 1
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Apply pressure while leaving blue mana open. Save Stifle for the storm trigger. Countering the original spell still leaves the trigger that creates the copies.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "If Snap targets your Dreadnought, phase it out with Vision Charm. With its only target gone, Snap cannot untap their lands. Count both players’ spells for your own Brain Freeze.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "If you see Defense Grid or an artifact mana engine, add two Annul for two Flash of Insight. Against a spell-only build keep the draw spells. A lethal mill still requires them to draw.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Defense Grid"
+      },
+      {
+        "card": "Duress"
+      },
+      {
+        "card": "Xantid Swarm"
+      }
+    ]
+  },
+  "mono-black-contamination": {
+    "name": "Mono-Black Contamination",
+    "experimental": true,
+    "aliases": [
+      "Contamination",
+      "Mono Black Contamination",
+      "Zombie Contamination",
+      "Nether Spirit"
+    ],
+    "archetype": "Black mana lock",
+    "strategy": "Contamination makes lands produce black mana. Recurring creatures or tokens pay the upkeep cost to keep you off blue.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Brain Freeze": 1,
+        "Daze": 2,
+        "Opt": 1
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Counter the enchantment while you still have blue mana. A second Chain of Vapor gives you another answer if you can float blue before the lock resolves.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "In response to Contamination, tap an Island for blue. After it resolves, use that mana to bounce it in the same step or phase. Once the mana is gone, your Islands cannot cast Chain.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "If the upkeep sacrifice depends on one creature, bounce it before the trigger resolves when possible. Never Stifle the Contamination upkeep trigger, since that lets them keep it for free.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Duress"
+      },
+      {
+        "card": "Diabolic Edict"
+      },
+      {
+        "card": "Cabal Therapy"
+      }
+    ]
+  },
+  "astral-slide": {
+    "name": "Astral Slide",
+    "experimental": true,
+    "aliases": [
+      "Slide",
+      "Rift",
+      "RW Cycling"
+    ],
+    "archetype": "Cycling control",
+    "strategy": "Astral Slide exiles attackers when a player cycles. Lightning Rift converts cycling into damage.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Chain of Vapor": 1
+      },
+      "out": {
+        "Daze": 2,
+        "Brain Freeze": 1,
+        "Opt": 1
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Prioritize countering Slide. If Dreadnought returns from exile it triggers again, so keep a second enabler available. Push damage while they have little mana to cycle.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Stifle the Slide trigger targeting your attacker. Countering the cycling ability itself still leaves the Slide trigger. Phasing out saves the creature but costs this attack.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Bounce Slide at their end step before you attack. If they cycle in response, protect your creature separately. Keep a counter for Disenchant or Swords to Plowshares.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Disenchant"
+      },
+      {
+        "card": "Swords to Plowshares"
+      },
+      {
+        "card": "Red Elemental Blast"
+      },
+      {
+        "card": "Pyroblast"
+      }
+    ]
+  },
+  "survival-rock": {
+    "name": "Survival Rock",
+    "experimental": true,
+    "aliases": [
+      "SurviRock",
+      "Survi Rock",
+      "Survival The Rock",
+      "BG Survival"
+    ],
+    "archetype": "Black / green toolbox",
+    "strategy": "Survival of the Fittest turns spare creatures into answers such as Uktabi Orangutan. Pernicious Deed can clear the board.",
+    "sideboard": {
+      "in": {
+        "Annul": 3,
+        "Back to Basics": 2
+      },
+      "out": {
+        "Daze": 2,
+        "Brain Freeze": 1,
+        "Foil": 2
+      }
+    },
+    "notes": [
+      {
+        "category": "Plan",
+        "text": "Counter Survival on sight if you can. Once it resolves, they can find artifact removal at instant speed and cast it on their turn. Race before their toolbox takes over.",
+        "source": "ai"
+      },
+      {
+        "category": "Key play",
+        "text": "Stifle the Orangutan trigger or a Deed activation. They sacrifice Deed as a cost, so one Stifle trades for the whole enchantment. Keep Vision Charm for a second answer.",
+        "source": "ai"
+      },
+      {
+        "category": "Post-board",
+        "text": "Bring Back to Basics against nonbasic-heavy builds. If they fetch mostly basics or rely on mana creatures, keep both Foil instead. Watch for discard before exposing the 12/12.",
+        "source": "ai"
+      }
+    ],
+    "threatSource": "ai",
+    "watchOutFor": [
+      {
+        "card": "Naturalize"
+      },
+      {
+        "card": "Uktabi Orangutan"
+      },
+      {
+        "card": "Choke"
+      },
+      {
+        "card": "Diabolic Edict"
+      }
+    ]
   }
 }
